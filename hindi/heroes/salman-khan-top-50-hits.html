@@ -6,17 +6,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-    <title>Shah Rukh Khan Top 100 Hits | PlaylistVerse</title>
+    <title>Salman Khan Top 50 Hits | PlaylistVerse</title>
 
     <meta name="description"
-        content="Shah Rukh Khan's top 100 Bollywood songs, including the trending Tu Mil Jaaye from King, plus romantic melodies and blockbuster hits.">
+        content="Salman Khan's top 50 Bollywood songs — wedding anthems and dance chartbusters — curated by PlaylistVerse with his full career story.">
 
     <meta name="keywords"
-        content="Shah Rukh Khan songs, Shah Rukh Khan Top Hits, Shah Rukh Khan Hindi songs, SRK songs, King Khan songs">
+        content="Salman Khan songs, Salman Khan Top Hits, Salman Khan Hindi songs, Salman Khan Bollywood hits, Bhaijaan songs">
 
     <meta name="robots" content="index,follow">
 
-    <link rel="canonical" href="https://playlistverse.in/hindi/heroes/shah-rukh-khan-top-100-hits.html">
+    <link rel="canonical" href="https://playlistverse.in/hindi/heroes/salman-khan-top-50-hits.html">
 
     <link rel="stylesheet" href="/style.css">
 
@@ -26,21 +26,21 @@
 
     <meta property="og:type" content="music.playlist">
 
-    <meta property="og:title" content="Shah Rukh Khan Top 100 Hits">
+    <meta property="og:title" content="Salman Khan Top 50 Hits">
 
-    <meta property="og:description" content="Shah Rukh Khan's top 100 Bollywood songs, including the trending Tu Mil Jaaye from King, plus romantic melodies and blockbuster hits.">
+    <meta property="og:description" content="Salman Khan's top 50 Bollywood songs — wedding anthems and dance chartbusters — curated by PlaylistVerse with his full career story.">
 
-    <meta property="og:url" content="https://playlistverse.in/hindi/heroes/shah-rukh-khan-top-100-hits.html">
+    <meta property="og:url" content="https://playlistverse.in/hindi/heroes/salman-khan-top-50-hits.html">
 
-    <meta property="og:image" content="https://playlistverse.in/images/hindi/heroes/shah-rukh-khan.webp">
+    <meta property="og:image" content="https://playlistverse.in/images/hindi/heroes/salman-khan.webp">
 
     <meta name="twitter:card" content="summary_large_image">
 
-    <meta name="twitter:title" content="Shah Rukh Khan Top 100 Hits">
+    <meta name="twitter:title" content="Salman Khan Top 50 Hits">
 
-    <meta name="twitter:description" content="Shah Rukh Khan's top 100 Bollywood songs — romantic melodies and blockbuster hits.">
+    <meta name="twitter:description" content="Salman Khan's top 50 Bollywood songs — wedding anthems and dance chartbusters.">
 
-    <meta name="twitter:image" content="https://playlistverse.in/images/hindi/heroes/shah-rukh-khan.webp">
+    <meta name="twitter:image" content="https://playlistverse.in/images/hindi/heroes/salman-khan.webp">
 
     <style>
         .artist-faq { margin-top: 2.5rem; }
@@ -72,6 +72,66 @@
         }
         .faq-body h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
         .faq-body p { margin: 0; }
+
+        .platform-tabs { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: nowrap; }
+        .platform-tab {
+            flex: 1;
+            border: none;
+            cursor: pointer;
+            padding: 0.55rem 0.6rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.92rem;
+            text-align: center;
+            white-space: nowrap;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+        @media (max-width: 480px) {
+            .platform-tabs { gap: 0.3rem; }
+            .platform-tab { padding: 0.45rem 0.3rem; font-size: 0.68rem; border-radius: 8px; }
+        }
+        .platform-tab[data-tab="spotify"] { color: #1DB954; background: rgba(29,185,84,0.10); }
+        .platform-tab[data-tab="spotify"].active { color: #fff; background: #1DB954; }
+
+        .platform-tab[data-tab="ytmusic"] { color: #FF0000; background: rgba(255,0,0,0.08); }
+        .platform-tab[data-tab="ytmusic"].active { color: #fff; background: #FF0000; }
+
+        .platform-tab[data-tab="amazonmusic"] { color: #00A8E1; background: rgba(0,168,225,0.10); }
+        .platform-tab[data-tab="amazonmusic"].active { color: #fff; background: #00A8E1; }
+
+        .platform-panel { display: none; }
+        .platform-panel.active { display: block; }
+        .amazon-music-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.75rem;
+            padding: 2rem 1.5rem;
+            border-radius: 12px;
+            background: linear-gradient(90deg, rgba(0,168,225,0.08), rgba(0,168,225,0.02));
+            border: 1px solid rgba(0,168,225,0.25);
+        }
+        .amazon-music-card p { margin: 0; }
+        .amazon-music-card a.btn-link {
+            display: inline-block;
+            padding: 0.6rem 1.3rem;
+            border-radius: 8px;
+            background: #00A8E1;
+            color: #fff;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .yt-music-card {
+            background: linear-gradient(90deg, rgba(255,0,0,0.08), rgba(255,0,0,0.02));
+            border: 1px solid rgba(255,0,0,0.25);
+        }
+        .yt-music-card a.btn-link.yt-btn { background: #FF0000; }
+        .yt-preview-label {
+            font-size: 0.85rem;
+            color: #6b7280;
+            margin: 0.9rem 0 0.4rem;
+        }
+
         .whatsapp-banner {
             display: flex;
             align-items: center;
@@ -83,7 +143,14 @@
             background: #25D366;
             margin: 2.5rem 0;
         }
-        .whatsapp-banner p { margin: 0; flex: 1; min-width: 0; color: #fff; font-weight: 600; font-size: 0.98rem; }
+        .whatsapp-banner p {
+            margin: 0;
+            flex: 1;
+            min-width: 0;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.98rem;
+        }
         .whatsapp-banner .wa-short { display: none; }
         .whatsapp-banner a.btn-link {
             flex-shrink: 0;
@@ -105,6 +172,15 @@
             .whatsapp-banner .wa-short { display: inline; }
             .whatsapp-banner a.btn-link { padding: 0.45rem 0.8rem; font-size: 0.8rem; }
         }
+        .suggest-song {
+            margin: 1.5rem 0 0;
+            padding: 0.9rem 1.1rem;
+            border-radius: 10px;
+            border-left: 3px solid #4f46e5;
+            background: rgba(79,70,229,0.06);
+        }
+        .suggest-song p { margin: 0; }
+        .suggest-song a { color: #4f46e5; font-weight: 600; }
     </style>
 
 </head>
@@ -119,80 +195,85 @@
             <a href="/" aria-label="Home">
                 <i class="bi bi-house-door-fill"></i>
             </a>
-            <span>›</span>
+            <span>&rsaquo;</span>
 
             <a href="../index.html">Hindi</a>
-            <span>›</span>
+            <span>&rsaquo;</span>
 
             <a href="index.html">Heroes</a>
-            <span>›</span>
+            <span>&rsaquo;</span>
 
-            <span class="current">Shah Rukh Khan Top 100 Hits</span>
+            <span class="current">Salman Khan Top 50 Hits</span>
         </nav>
 
-        <!-- Artist Header with Custom Visual -->
         <div class="artist-header">
-            <!-- Drop your artist image here: images/hindi/heroes/shah-rukh-khan.webp -->
-            <img src="/images/hindi/heroes/shah-rukh-khan.webp" alt="Shah Rukh Khan Top Hits"
+            <img src="/images/hindi/heroes/salman-khan.webp" alt="Salman Khan Top Hits"
                 class="artist-cover-image">
 
             <div class="artist-info">
-                <h1>Shah Rukh Khan Top 100 Hits</h1>
-                <p>Bollywood's "King of Romance" built a soundtrack legacy that spans villain-era menace, heartbreak
-                    ballads, and the arms-outstretched dance move that became shorthand for Hindi cinema itself.
-                    This collection brings together his biggest song moments across more than three decades,
-                    from early 90s hits to "Tu Mil Jaaye," the new song from his upcoming film King that everyone is replaying right now.
-                </p>
+                <h1>Salman Khan — 50 of His Biggest Bollywood Songs</h1>
+                <p>Ask five people for their favourite Salman Khan song and you'll get five different decades, so here are 50 that cover all of them, from soft 80s romance to the dance floors of today.</p>
             </div>
         </div>
 
         <!-- PLAYLIST EMBEDS -->
         <section class="artist-playlists">
-            <h2>Top Playlists</h2>
+            <h2>Listen Now</h2>
 
-            <div class="grid">
+            <div class="card">
+                <h3>🔥 Salman Khan Top 50 Hits</h3>
 
-                <div class="card">
-                    <h3>🔥 Shah Rukh Khan Top 100 Hits</h3>
-                    <!-- Replace src with the specific embed link -->
-                    <iframe style="border-radius:12px" title="Shah Rukh Khan Top 100 Hits"
-                        src="https://open.spotify.com/embed/playlist/2coutPEKXpozZNNZjmEoLY" width="100%" height="352"
+                <div class="platform-tabs" role="tablist">
+                    <button type="button" class="platform-tab active" data-tab="spotify">Spotify</button>
+                    <button type="button" class="platform-tab" data-tab="ytmusic">YouTube Music</button>
+                    <button type="button" class="platform-tab" data-tab="amazonmusic">Amazon Music</button>
+                </div>
+
+                <div class="platform-panel active" data-panel="spotify">
+                    <iframe style="border-radius:12px" title="Salman Khan Top 50 Hits on Spotify"
+                        src="https://open.spotify.com/embed/playlist/1Hvlpo6jMqDnJkM8Xwqj4C" width="100%" height="352"
                         frameBorder="0" allowfullscreen=""
                         allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
                         loading="lazy"></iframe>
                 </div>
 
+                <div class="platform-panel" data-panel="ytmusic">
+                    <div class="amazon-music-card yt-music-card">
+                        <p>Prefer listening in the YouTube Music app? Tap below to open the full playlist there.</p>
+                        <a class="btn-link yt-btn" href="https://music.youtube.com/playlist?list=PLInYIKoL4KJ0" target="_blank" rel="noopener noreferrer">Open in YouTube Music</a>
+                    </div>
+                    <p class="yt-preview-label">Or preview it right here:</p>
+                    <iframe style="border-radius:12px;" title="Salman Khan Top 50 Hits preview on YouTube"
+                        src="https://www.youtube.com/embed/videoseries?list=PLInYIKoL4KJ0"
+                        width="100%" height="352" frameBorder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen loading="lazy"></iframe>
+                </div>
+
+                <div class="platform-panel" data-panel="amazonmusic">
+                    <div class="amazon-music-card">
+                        <p>Amazon Music doesn't support embedded playlist players, so this one opens directly in Amazon Music.</p>
+                        <a class="btn-link" href="https://music.amazon.in/user-playlists/509196aff33040faacf4cb7d10c9d164i8n0" target="_blank" rel="noopener noreferrer">Open in Amazon Music</a>
+                    </div>
+                </div>
             </div>
         </section>
 
         <section class="artist-tracklist">
-            <h2>Trending Now: "Tu Mil Jaaye" from King</h2>
-            <p>The song everyone is replaying this season is <strong>"Tu Mil Jaaye,"</strong> the first track from <strong>King</strong>. It dropped at midnight on 2 November 2026, Shah Rukh Khan's 61st birthday. Reports say it passed 36 million YouTube views in its first 24 hours and has since crossed 100 million plays across platforms.</p>
+            <h2>Start Here: 5 Songs Everyone Knows</h2>
             <ul>
-                <li><strong>Music:</strong> Sachin–Jigar, who took over the whole King soundtrack after Anirudh stepped away from the project</li>
-                <li><strong>Singers:</strong> <a href="../singers/arijit-singh-top-100-hits.html">Arijit Singh</a> and <a href="../singers/madhubanti-bagchi-top-50-hits.html">Madhubanti Bagchi</a>, with an English rap section by Ed Sheeran</li>
-                <li><strong>Lyrics:</strong> Kumaar, with choreography by Piyush–Shazia</li>
-                <li><strong>On screen:</strong> Shah Rukh Khan with Deepika Padukone</li>
+                <li><strong>Dil Deewana</strong> — Maine Pyaar Kiya (1989). The song that introduced the soft, romantic "Prem" image that made him a star.</li>
+                <li><strong>Didi Tera Devar Deewana</strong> — Hum Aapke Hain Koun..! (1994). Still one of the most played wedding songs in the country.</li>
+                <li><strong>Oh Oh Jaane Jaana</strong> — Pyaar Kiya To Darna Kya (1998). His ripped-jeans look from this song was widely copied.</li>
+                <li><strong>Chunari Chunari</strong> — Biwi No.1 (1999). Anu Malik's music, sung by Abhijeet and Anuradha Sriram, from a film that was a major commercial hit.</li>
+                <li><strong>Tere Mast Mast Do Nain</strong> — Dabangg (2010). Composed by Sajid–Wajid and sung by Rahat Fateh Ali Khan and Shreya Ghoshal, it topped the music, radio and streaming charts.</li>
             </ul>
-            <p><strong>King</strong> is an action thriller directed by Siddharth Anand, who made <em>Pathaan</em> with Shah Rukh. Suhana Khan makes her big-screen debut in it, alongside Deepika Padukone, Abhishek Bachchan, Rani Mukerji and Anil Kapoor. It releases on 24 December 2026 and is Shah Rukh's first theatrical release since <em>Dunki</em> (2023). A second song, "Daddy Cool," with Shah Rukh and Kareena Kapoor Khan, has also been released.</p>
         </section>
 
         <section class="artist-bio">
-            <h2>Who Is Shah Rukh Khan?</h2>
-            <p>Born Shahrukh Khan on 2 November 1965 in New Delhi, he trained in theatre under Barry John and studied at Hansraj College before breaking into television with "Fauji" (1989) and "Circus." His Bollywood debut came with "Deewana" (1992), which won him the Filmfare Award for Best Male Debut. He was first known for villainous roles in "Baazigar" (1993), "Darr" (1993), and "Anjaam" (1994) — "Baazigar" brought his first Filmfare Best Actor win — before "Dilwale Dulhania Le Jayenge" (1995) reset his image entirely and made his on-screen pairing with Kajol iconic.</p>
-            <p>He's since starred in over 100 films, holding a record eight Filmfare Best Actor awards, and won the National Film Award for Best Actor for "Jawan" in 2025. He co-owns the production house Red Chillies Entertainment with wife Gauri Khan, and became a co-owner of the IPL's Kolkata Knight Riders in 2008. He received India's Padma Shri in 2005, France's Ordre des Arts et des Lettres in 2007, and the Legion of Honour in 2014. His next film, King, arrives on 24 December 2026.</p>
-        </section>
-
-        <section class="artist-tracklist">
-            <h2>Notable Songs</h2>
-            <ul>
-                <li><strong>Tu Mil Jaaye</strong> — from "King" (2026), the trending first single, with music by Sachin–Jigar</li>
-                <li><strong>Tujhe Dekha To</strong> — from "Dilwale Dulhania Le Jayenge" (1995), his career-defining romantic anthem</li>
-                <li><strong>Chaiyya Chaiyya</strong> — from "Dil Se" (1998), filmed atop a moving train without safety harnesses</li>
-                <li><strong>Kuch Kuch Hota Hai</strong> — title track from the 1998 film that cemented his romantic-hero image</li>
-                <li><strong>Suraj Hua Maddham</strong> — from "Kabhi Khushi Kabhie Gham" (2001)</li>
-                <li><strong>Zinda</strong> — from "Jawan" (2023), part of his award-winning 2020s comeback run</li>
-            </ul>
+            <h2>Who Is Salman Khan?</h2>
+            <p>Born Abdul Rashid Salim Salman Khan on 27 December 1965 in Indore, he grew up around the film industry — his father Salim Khan co-wrote some of Bollywood's biggest hits as one half of Salim-Javed. Salman's own start was quieter, a supporting role in 1988's "Biwi Ho To Aisi," but everything changed a year later. Sooraj Barjatya's "Maine Pyaar Kiya" made him an overnight star, won him the Filmfare Award for Best Male Debut, and introduced the soft-spoken "Prem" persona that Bollywood romance spent the next decade imitating.</p>
+            <p>What's interesting is that Salman himself rarely sings — his real gift has always been picking the song that gets stuck in your head for a decade. "Didi Tera Devar Deewana," from "Hum Aapke Hain Koun..!" in 1994, is still played at more Indian weddings than almost anything else. After a rough patch at the box office in the early 2000s, "Wanted" (2009) and the "Dabangg" films reinvented him completely, and he even stepped up to sing a couple of his own tracks — "Jag Ghoomeya" and "Main Hoon Hero Tera" among them. Off screen, he founded the Being Human Foundation in 2007, and has two National Film Awards to his name as a producer, for "Chillar Party" and "Bajrangi Bhaijaan."</p>
         </section>
 
         <div class="whatsapp-banner">
@@ -204,19 +285,17 @@
 
             <h2>Why This Playlist</h2>
 
-            <ul>
+            <p>I made this the way I'd make one for friends. Streaming numbers only tell you what's popular
+                this month, and they miss the songs that get played at every wedding, every sangeet and every
+                long drive home. So next to the obvious chart hits you'll find the ones people actually ask
+                the DJ for, the kind that gets an uncle humming along without him realising.</p>
 
-                <li>100 handpicked songs spanning over three decades of Bollywood</li>
+            <p>It's fifty songs from more than three decades of Salman's films, and I add new ones when they
+                earn their place. You can play it right here on the page, so there's nothing to install.</p>
 
-                <li>Best romantic hits and blockbuster anthems side by side</li>
-
-                <li>Evergreen classics from his 90s peak to his 2020s comeback</li>
-
-                <li>High quality Top Hits collection</li>
-
-                <li>Regularly updated</li>
-
-            </ul>
+            <div class="suggest-song">
+                <p>Missing a favourite Salman Khan song? <a href="mailto:playlistverse.in@gmail.com?subject=Song%20suggestion%3A%20Salman%20Khan">Suggest it here</a></p>
+            </div>
 
         </section>
 
@@ -225,26 +304,20 @@
             <div class="faq-list">
                 <div class="faq-item">
                     <div class="faq-body">
-                        <h3>What was Shah Rukh Khan's debut Bollywood film?</h3>
-                        <p>"Deewana" (1992), which won him the Filmfare Award for Best Male Debut and launched his film career after a run of television roles.</p>
+                        <h3>What was Salman Khan's breakout song?</h3>
+                        <p>"Dil Deewana," from his 1989 debut hit "Maine Pyaar Kiya," established the soft, romantic "Prem" image that defined his early career.</p>
                     </div>
                 </div>
                 <div class="faq-item">
                     <div class="faq-body">
-                        <h3>How many Filmfare Awards has Shah Rukh Khan won?</h3>
-                        <p>He holds a record eight Filmfare Best Actor awards, part of 14 Filmfare wins overall, and won the National Film Award for Best Actor for "Jawan" in 2025.</p>
+                        <h3>Does Salman Khan sing his own songs?</h3>
+                        <p>Occasionally — he's lent his own voice to tracks like "Jag Ghoomeya" (Sultan) and "Main Hoon Hero Tera" (Hero), though most of his soundtracks are sung by professional playback singers.</p>
                     </div>
                 </div>
                 <div class="faq-item">
                     <div class="faq-body">
-                        <h3>What is Shah Rukh Khan's most iconic song?</h3>
-                        <p>"Tujhe Dekha To," from "Dilwale Dulhania Le Jayenge" (1995), is widely considered his defining romantic anthem and remains one of Bollywood's most-loved love songs.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-body">
-                        <h3>What is "Tu Mil Jaaye" from King?</h3>
-                        <p>"Tu Mil Jaaye" is the first song from Shah Rukh Khan's film "King," released on 2 November 2026. Sachin–Jigar composed it, Arijit Singh and Madhubanti Bagchi sang it, and Ed Sheeran adds an English rap section. It features Shah Rukh Khan and Deepika Padukone.</p>
+                        <h3>What is Salman Khan's most iconic wedding song?</h3>
+                        <p>"Didi Tera Devar Deewana," from "Hum Aapke Hain Koun..!" (1994), remains one of Bollywood's most-played wedding anthems three decades on.</p>
                     </div>
                 </div>
             </div>
@@ -256,24 +329,24 @@
 
             <div class="related-grid" id="relatedGrid">
 
-                <a href="../singers/shreya-ghoshal-top-100-hits.html" class="related-card">
-                    <img src="/images/hindi/singers/shreya-ghoshal.webp" alt="Shreya Ghoshal" loading="lazy">
-                    <h3>Shreya Ghoshal</h3>
-                </a>
-
-                <a href="../singers/udit-narayan-top-100-hits.html" class="related-card">
-                    <img src="/images/hindi/singers/udit-narayan.webp" alt="Udit Narayan" loading="lazy">
-                    <h3>Udit Narayan</h3>
-                </a>
-
-                <a href="salman-khan-top-50-hits.html" class="related-card">
-                    <img src="/images/hindi/heroes/salman-khan.webp" alt="Salman Khan" loading="lazy">
-                    <h3>Salman Khan</h3>
+                <a href="shah-rukh-khan-top-100-hits.html" class="related-card">
+                    <img src="/images/hindi/heroes/shah-rukh-khan.webp" alt="Shah Rukh Khan" loading="lazy">
+                    <h3>Shah Rukh Khan</h3>
                 </a>
 
                 <a href="emraan-hashmi-top-100-hits.html" class="related-card">
                     <img src="/images/hindi/heroes/emraan-hashmi.webp" alt="Emraan Hashmi" loading="lazy">
                     <h3>Emraan Hashmi</h3>
+                </a>
+
+                <a href="../singers/kumar-sanu-top-50-hits.html" class="related-card">
+                    <img src="/images/hindi/singers/kumar-sanu.webp" alt="Kumar Sanu" loading="lazy">
+                    <h3>Kumar Sanu</h3>
+                </a>
+
+                <a href="../singers/arijit-singh-top-100-hits.html" class="related-card">
+                    <img src="/images/hindi/singers/arijit-singh.webp" alt="Arijit Singh" loading="lazy">
+                    <h3>Arijit Singh</h3>
                 </a>
 
             </div>
@@ -283,44 +356,25 @@
     </main>
 
     <script type="application/ld+json">
+
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "MusicPlaylist",
-      "name": "Shah Rukh Khan Top 100 Hits",
-      "description": "Shah Rukh Khan's top 100 Bollywood songs, including the trending Tu Mil Jaaye from King, curated by PlaylistVerse.",
-      "url": "https://playlistverse.in/hindi/heroes/shah-rukh-khan-top-100-hits.html",
-      "image": "https://playlistverse.in/images/hindi/heroes/shah-rukh-khan.webp",
-      "numTracks": "100"
+      "name": "Salman Khan Top 50 Hits",
+      "description": "Salman Khan's top 50 Bollywood songs, wedding anthems and dance chartbusters, curated by PlaylistVerse.",
+      "url": "https://playlistverse.in/hindi/heroes/salman-khan-top-50-hits.html",
+      "image": "https://playlistverse.in/images/hindi/heroes/salman-khan.webp",
+      "numTracks": "50"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://playlistverse.in/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Hindi",
-          "item": "https://playlistverse.in/hindi/index.html"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Heroes",
-          "item": "https://playlistverse.in/hindi/heroes/index.html"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Shah Rukh Khan",
-          "item": "https://playlistverse.in/hindi/heroes/shah-rukh-khan-top-100-hits.html"
-        }
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://playlistverse.in/"},
+        {"@type": "ListItem", "position": 2, "name": "Hindi", "item": "https://playlistverse.in/hindi/index.html"},
+        {"@type": "ListItem", "position": 3, "name": "Heroes", "item": "https://playlistverse.in/hindi/heroes/index.html"},
+        {"@type": "ListItem", "position": 4, "name": "Salman Khan", "item": "https://playlistverse.in/hindi/heroes/salman-khan-top-50-hits.html"}
       ]
     },
     {
@@ -328,41 +382,41 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What was Shah Rukh Khan's debut Bollywood film?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Deewana (1992), which won him the Filmfare Award for Best Male Debut and launched his film career after a run of television roles."
-          }
+          "name": "What was Salman Khan's breakout song?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Dil Deewana, from his 1989 debut hit Maine Pyaar Kiya, established the soft, romantic Prem image that defined his early career."}
         },
         {
           "@type": "Question",
-          "name": "How many Filmfare Awards has Shah Rukh Khan won?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "He holds a record eight Filmfare Best Actor awards, part of 14 Filmfare wins overall, and won the National Film Award for Best Actor for Jawan in 2025."
-          }
+          "name": "Does Salman Khan sing his own songs?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Occasionally — he's lent his own voice to tracks like Jag Ghoomeya (Sultan) and Main Hoon Hero Tera (Hero), though most of his soundtracks are sung by professional playback singers."}
         },
         {
           "@type": "Question",
-          "name": "What is Shah Rukh Khan's most iconic song?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Tujhe Dekha To, from Dilwale Dulhania Le Jayenge (1995), is widely considered his defining romantic anthem and remains one of Bollywood's most-loved love songs."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is \"Tu Mil Jaaye\" from King?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "\"Tu Mil Jaaye\" is the first song from Shah Rukh Khan's film \"King,\" released on 2 November 2026. Sachin–Jigar composed it, Arijit Singh and Madhubanti Bagchi sang it, and Ed Sheeran adds an English rap section. It features Shah Rukh Khan and Deepika Padukone."
-          }
+          "name": "What is Salman Khan's most iconic wedding song?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Didi Tera Devar Deewana, from Hum Aapke Hain Koun..! (1994), remains one of Bollywood's most-played wedding anthems three decades on."}
         }
       ]
     }
   ]
 }
+
 </script>
+
+    <script>
+        (function () {
+            var tabs = document.querySelectorAll(".platform-tab");
+            var panels = document.querySelectorAll(".platform-panel");
+            tabs.forEach(function (tab) {
+                tab.addEventListener("click", function () {
+                    var target = tab.getAttribute("data-tab");
+                    tabs.forEach(function (t) { t.classList.remove("active"); });
+                    panels.forEach(function (p) { p.classList.remove("active"); });
+                    tab.classList.add("active");
+                    document.querySelector('.platform-panel[data-panel="' + target + '"]').classList.add("active");
+                });
+            });
+        })();
+    </script>
 
     <script>
         (function () {
