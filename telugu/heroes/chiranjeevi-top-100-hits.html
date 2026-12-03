@@ -45,6 +45,37 @@
     <meta name="twitter:image" content="https://playlistverse.in/images/telugu/heroes/chiranjeevi.webp">
 
     <style>
+        .artist-faq { margin-top: 2.5rem; }
+        .faq-list { counter-reset: faq-counter; margin-top: 1.25rem; }
+        .faq-item {
+            counter-increment: faq-counter;
+            position: relative;
+            display: flex;
+            gap: 1rem;
+            padding: 1.1rem 1.25rem 1.1rem 1.1rem;
+            margin-bottom: 0.9rem;
+            border-left: 3px solid #4f46e5;
+            border-radius: 10px;
+            background: linear-gradient(90deg, rgba(79,70,229,0.06), rgba(6,182,212,0.04));
+        }
+        .faq-item::before {
+            content: counter(faq-counter);
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #4f46e5, #06b6d4);
+            color: #fff;
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+        .faq-body h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
+        .faq-body p { margin: 0; }
+
+        
         .platform-tabs { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: nowrap; }
         .platform-tab {
             flex: 1;
@@ -98,7 +129,62 @@
             border: 1px solid rgba(255,0,0,0.25);
         }
         .yt-music-card a.btn-link.yt-btn { background: #FF0000; }
-    </style>
+.yt-preview-label {
+            font-size: 0.85rem;
+            color: #6b7280;
+            margin: 0.9rem 0 0.4rem;
+        }
+
+        .whatsapp-banner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            flex-wrap: nowrap;
+            padding: 1.1rem 1.4rem;
+            border-radius: 12px;
+            background: #25D366;
+            margin: 2.5rem 0;
+        }
+        .whatsapp-banner p {
+            margin: 0;
+            flex: 1;
+            min-width: 0;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.98rem;
+        }
+        .whatsapp-banner .wa-short { display: none; }
+        .whatsapp-banner a.btn-link {
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.55rem 1.2rem;
+            border-radius: 999px;
+            background: #fff;
+            color: #128C4A;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        @media (max-width: 600px) {
+            .whatsapp-banner { padding: 0.8rem 0.9rem; gap: 0.6rem; }
+            .whatsapp-banner p { font-size: 0.85rem; }
+            .whatsapp-banner .wa-long { display: none; }
+            .whatsapp-banner .wa-short { display: inline; }
+            .whatsapp-banner a.btn-link { padding: 0.45rem 0.8rem; font-size: 0.8rem; }
+        }
+        .suggest-song {
+            margin: 1.5rem 0 0;
+            padding: 0.9rem 1.1rem;
+            border-radius: 10px;
+            border-left: 3px solid #4f46e5;
+            background: rgba(79,70,229,0.06);
+        }
+        .suggest-song p { margin: 0; }
+        .suggest-song a { color: #4f46e5; font-weight: 600; }
+        </style>
 
 </head>
 
@@ -137,7 +223,7 @@
 
         <!-- PLAYLIST EMBEDS -->
         <section class="artist-playlists">
-            <h2>Top Playlists</h2>
+            <h2>Listen Now</h2>
 
             <div class="card">
                 <h3>🔥 Megastar Chiranjeevi Top 100 Hits</h3>
@@ -154,10 +240,11 @@
 
                 <div class="platform-panel" data-panel="ytmusic">
                     <div class="amazon-music-card yt-music-card">
-                        <p>YouTube doesn't offer an embeddable player that matches the YouTube Music app experience, so this opens the full experience directly in YouTube Music. A quick preview is embedded below.</p>
+                        <p>Prefer listening in the YouTube Music app? Tap below to open the full playlist there.</p>
                         <a class="btn-link yt-btn" href="https://music.youtube.com/playlist?list=PLUq-fCX05tN0gw92tmHeZY9Jw8LU5lHpw" target="_blank" rel="noopener noreferrer">Open in YouTube Music</a>
                     </div>
-                    <iframe style="border-radius:12px; margin-top: 1rem;" title="Megastar Chiranjeevi Top 100 Hits preview on YouTube"
+                    <p class="yt-preview-label">Or preview it right here:</p>
+                    <iframe style="border-radius:12px;" title="Megastar Chiranjeevi Top 100 Hits preview on YouTube"
                         src="https://www.youtube.com/embed/videoseries?list=PLUq-fCX05tN0gw92tmHeZY9Jw8LU5lHpw"
                         width="100%" height="352" frameBorder="0"
                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -212,41 +299,52 @@
             <p>This is where the shift became most obvious. After "Indra" (2002), his filmography grew much less frequent — "Tagore" (2003), "Andarivadu" (2005), "Jai Chiranjeeva" (2005), and "Stalin" (2006), followed by a long gap before his next release as he moved toward politics and, later, his 2019 comeback.</p>
         </section>
 
+        <div class="whatsapp-banner">
+            <p><i class="bi bi-whatsapp"></i> <span class="wa-long">Follow PlaylistVerse on WhatsApp for new playlist drops</span><span class="wa-short">Follow us on WhatsApp</span></p>
+            <a class="btn-link" href="https://whatsapp.com/channel/0029VaDkrvS6rsQqKtzeWH0n" target="_blank" rel="noopener noreferrer">Follow Channel</a>
+        </div>
+
         <section>
 
             <h2>Why This Playlist</h2>
 
-            <ul>
+            <p>Streaming numbers only tell you what's popular this month, and they miss the songs that get played at every celebration and every dance floor. So next to the obvious chart hits you'll find the Chiranjeevi numbers people actually ask for, the kind that gets the whole room on its feet.</p>
 
-                <li>100 handpicked Chiranjeevi songs spanning five decades of Telugu cinema</li>
+            <p>It's 100 songs from five decades of Chiranjeevi's films, and I add new ones when they earn their place. You can play it right here on the page, so there's nothing to install.</p>
 
-                <li>Evergreen dance numbers, romantic melodies and mass chartbusters in one place</li>
-
-                <li>High quality Top Hits collection that works on mobile and desktop</li>
-
-                <li>Regularly updated by PlaylistVerse</li>
-
-            </ul>
+            <div class="suggest-song">
+                <p>Missing a favourite Chiranjeevi song? <a href="mailto:playlistverse.in@gmail.com?subject=Song%20suggestion%3A%20Chiranjeevi">Suggest it here</a></p>
+            </div>
 
         </section>
 
         <section class="artist-faq">
             <h2>Frequently Asked Questions</h2>
-            <div class="faq-item">
-                <h3>What is Chiranjeevi's real name?</h3>
-                <p>He was born Konidela Siva Sankara Varaprasad; his mother suggested the screen name Chiranjeevi before his film debut.</p>
-            </div>
-            <div class="faq-item">
-                <h3>What is Chiranjeevi's highest-grossing film?</h3>
-                <p>"Sye Raa Narasimha Reddy" (2019), which grossed over ₹500 crore worldwide and marked a major comeback for him.</p>
-            </div>
-            <div class="faq-item">
-                <h3>How many Filmfare Awards has Chiranjeevi won?</h3>
-                <p>He holds a record ten Filmfare Best Actor awards in Telugu, along with three Nandi Awards, the Padma Bhushan (2006), and the Padma Vibhushan (2024).</p>
-            </div>
-            <div class="faq-item">
-                <h3>Has Chiranjeevi sung any songs himself?</h3>
-                <p>Yes. "Thammudu Are Thammudu" from "Master" (1997) was the first song he sang in a film, and he also sang "Chai Chai" in "Mrugaraju" (2001). Most of his other songs are sung by playback singers.</p>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>What is Chiranjeevi's real name?</h3>
+                        <p>He was born Konidela Siva Sankara Varaprasad; his mother suggested the screen name Chiranjeevi before his film debut.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>What is Chiranjeevi's highest-grossing film?</h3>
+                        <p>"Sye Raa Narasimha Reddy" (2019), which grossed over ₹500 crore worldwide and marked a major comeback for him.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>How many Filmfare Awards has Chiranjeevi won?</h3>
+                        <p>He holds a record ten Filmfare Best Actor awards in Telugu, along with three Nandi Awards, the Padma Bhushan (2006), and the Padma Vibhushan (2024).</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>Has Chiranjeevi sung any songs himself?</h3>
+                        <p>Yes. "Thammudu Are Thammudu" from "Master" (1997) was the first song he sang in a film, and he also sang "Chai Chai" in "Mrugaraju" (2001). Most of his other songs are sung by playback singers.</p>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -254,7 +352,7 @@
 
             <h2>You May Also Like</h2>
 
-            <div class="related-grid">
+            <div class="related-grid" id="relatedGrid">
 
                 <a href="balakrishna-top-100-hits.html" class="related-card">
                     <img src="/images/telugu/heroes/balakrishna.webp" alt="Balakrishna" width="1000" height="1015" loading="lazy" decoding="async">
@@ -349,6 +447,19 @@
                     document.querySelector('.platform-panel[data-panel="' + target + '"]').classList.add("active");
                 });
             });
+        })();
+    </script>
+
+<script>
+        (function () {
+            var grid = document.getElementById("relatedGrid");
+            if (!grid) return;
+            var cards = Array.prototype.slice.call(grid.children);
+            for (var i = cards.length - 1; i > 0; i--) {
+                var j = Math.floor(Math.random() * (i + 1));
+                var tmp = cards[i]; cards[i] = cards[j]; cards[j] = tmp;
+            }
+            cards.forEach(function (c) { grid.appendChild(c); });
         })();
     </script>
 
