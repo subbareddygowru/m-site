@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <title>Ileana D'Cruz Top 50 Hits | PlaylistVerse</title>
+
+    <meta name="description"
+        content="Ileana D'Cruz's top 50 Telugu songs, from Devadasu-era melodies to underrated gems, curated by PlaylistVerse with her career story.">
+
+    <meta name="keywords"
+        content="Ileana D'Cruz songs, Ileana Telugu songs, Ileana D'Cruz Top Hits, Ileana underrated songs, Ileana Telugu hits, Ileana playlist">
+
+    <meta name="robots" content="index,follow">
+
+    <link rel="canonical" href="https://playlistverse.in/telugu/heroines/ileana-dcruz-top-50-hits.html">
+
+    <link rel="stylesheet" href="/style.css">
+
+    <link rel="icon" href="/favicon.webp">
+
+    <!-- Open Graph -->
+
+    <meta property="og:type" content="music.playlist">
+
+    <meta property="og:title" content="Ileana D'Cruz Top 50 Hits">
+
+    <meta property="og:description" content="Ileana D'Cruz's top 50 Telugu songs, from Devadasu-era melodies to underrated gems, curated by PlaylistVerse with her career story.">
+
+    <meta property="og:url" content="https://playlistverse.in/telugu/heroines/ileana-dcruz-top-50-hits.html">
+
+    <meta property="og:image" content="https://playlistverse.in/images/telugu/heroines/ileana-dcruz.webp">
+
+    <meta name="twitter:card" content="summary_large_image">
+
+    <meta name="twitter:title" content="Ileana D'Cruz Top 50 Hits">
+
+    <meta name="twitter:description" content="Ileana D'Cruz's top 50 Telugu songs, plus the underrated ones most people skip.">
+
+    <meta name="twitter:image" content="https://playlistverse.in/images/telugu/heroines/ileana-dcruz.webp">
+
+    <style>
+        .artist-faq { margin-top: 2.5rem; }
+        .faq-list { counter-reset: faq-counter; margin-top: 1.25rem; }
+        .faq-item {
+            counter-increment: faq-counter;
+            position: relative;
+            display: flex;
+            gap: 1rem;
+            padding: 1.1rem 1.25rem 1.1rem 1.1rem;
+            margin-bottom: 0.9rem;
+            border-left: 3px solid #4f46e5;
+            border-radius: 10px;
+            background: linear-gradient(90deg, rgba(79,70,229,0.06), rgba(6,182,212,0.04));
+        }
+        .faq-item::before {
+            content: counter(faq-counter);
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #4f46e5, #06b6d4);
+            color: #fff;
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+        .faq-body h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
+        .faq-body p { margin: 0; }
+
+        .platform-tabs { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: nowrap; }
+        .platform-tab {
+            flex: 1;
+            border: none;
+            cursor: pointer;
+            padding: 0.55rem 0.6rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.92rem;
+            text-align: center;
+            white-space: nowrap;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+        @media (max-width: 480px) {
+            .platform-tabs { gap: 0.3rem; }
+            .platform-tab { padding: 0.45rem 0.3rem; font-size: 0.68rem; border-radius: 8px; }
+        }
+        .platform-tab[data-tab="spotify"] { color: #1DB954; background: rgba(29,185,84,0.10); }
+        .platform-tab[data-tab="spotify"].active { color: #fff; background: #1DB954; }
+
+        .platform-tab[data-tab="ytmusic"] { color: #FF0000; background: rgba(255,0,0,0.08); }
+        .platform-tab[data-tab="ytmusic"].active { color: #fff; background: #FF0000; }
+
+        .platform-tab[data-tab="amazonmusic"] { color: #00A8E1; background: rgba(0,168,225,0.10); }
+        .platform-tab[data-tab="amazonmusic"].active { color: #fff; background: #00A8E1; }
+
+        .platform-panel { display: none; }
+        .platform-panel.active { display: block; }
+        .amazon-music-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.75rem;
+            padding: 2rem 1.5rem;
+            border-radius: 12px;
+            background: linear-gradient(90deg, rgba(0,168,225,0.08), rgba(0,168,225,0.02));
+            border: 1px solid rgba(0,168,225,0.25);
+        }
+        .amazon-music-card p { margin: 0; }
+        .amazon-music-card a.btn-link {
+            display: inline-block;
+            padding: 0.6rem 1.3rem;
+            border-radius: 8px;
+            background: #00A8E1;
+            color: #fff;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .yt-music-card {
+            background: linear-gradient(90deg, rgba(255,0,0,0.08), rgba(255,0,0,0.02));
+            border: 1px solid rgba(255,0,0,0.25);
+        }
+        .yt-music-card a.btn-link.yt-btn { background: #FF0000; }
+        .yt-preview-label {
+            font-size: 0.85rem;
+            color: #6b7280;
+            margin: 0.9rem 0 0.4rem;
+        }
+
+        .whatsapp-banner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            flex-wrap: nowrap;
+            padding: 1.1rem 1.4rem;
+            border-radius: 12px;
+            background: #25D366;
+            margin: 2.5rem 0;
+        }
+        .whatsapp-banner p {
+            margin: 0;
+            flex: 1;
+            min-width: 0;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.98rem;
+        }
+        .whatsapp-banner .wa-short { display: none; }
+        .whatsapp-banner a.btn-link {
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.55rem 1.2rem;
+            border-radius: 999px;
+            background: #fff;
+            color: #128C4A;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        @media (max-width: 600px) {
+            .whatsapp-banner { padding: 0.8rem 0.9rem; gap: 0.6rem; }
+            .whatsapp-banner p { font-size: 0.85rem; }
+            .whatsapp-banner .wa-long { display: none; }
+            .whatsapp-banner .wa-short { display: inline; }
+            .whatsapp-banner a.btn-link { padding: 0.45rem 0.8rem; font-size: 0.8rem; }
+        }
+        .suggest-song {
+            margin: 1.5rem 0 0;
+            padding: 0.9rem 1.1rem;
+            border-radius: 10px;
+            border-left: 3px solid #4f46e5;
+            background: rgba(79,70,229,0.06);
+        }
+        .suggest-song p { margin: 0; }
+        .suggest-song a { color: #4f46e5; font-weight: 600; }
+    </style>
+
+</head>
+
+<body>
+    <!-- Nav Bar -->
+    <div id="header"></div>
+
+    <!-- ARTIST PROFILE SECTION -->
+    <main class="artist-page-container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="/" aria-label="Home">
+                <i class="bi bi-house-door-fill"></i>
+            </a>
+            <span>&rsaquo;</span>
+
+            <a href="../index.html">Telugu</a>
+            <span>&rsaquo;</span>
+
+            <a href="index.html">Heroines</a>
+            <span>&rsaquo;</span>
+
+            <span class="current">Ileana D'Cruz Top 50 Hits</span>
+        </nav>
+
+        <div class="artist-header">
+            <img src="/images/telugu/heroines/ileana-dcruz.webp" alt="Ileana D'Cruz Top Hits"
+                class="artist-cover-image">
+
+            <div class="artist-info">
+                <h1>Ileana D'Cruz — 50 of Her Best Telugu Songs</h1>
+                <p>Ileana's Telugu songs are mostly soft, romantic and easy to replay, so here are 50 of them, with a few underrated ones that deserve more plays than they get.</p>
+            </div>
+        </div>
+
+        <!-- PLAYLIST EMBEDS -->
+        <section class="artist-playlists">
+            <h2>Listen Now</h2>
+
+            <div class="card">
+                <h3>🔥 Ileana D'Cruz Top 50 Hits</h3>
+
+                <div class="platform-tabs" role="tablist">
+                    <button type="button" class="platform-tab active" data-tab="spotify">Spotify</button>
+                    <button type="button" class="platform-tab" data-tab="ytmusic">YouTube Music</button>
+                    <button type="button" class="platform-tab" data-tab="amazonmusic">Amazon Music</button>
+                </div>
+
+                <div class="platform-panel active" data-panel="spotify">
+                    <iframe style="border-radius:12px" title="Ileana D'Cruz Top 50 Hits on Spotify"
+                        src="https://open.spotify.com/embed/playlist/6kcT7f3pHiIcLyqZRPX3Nn" width="100%" height="352"
+                        frameBorder="0" allowfullscreen=""
+                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                        loading="lazy"></iframe>
+                </div>
+
+                <div class="platform-panel" data-panel="ytmusic">
+                    <div class="amazon-music-card yt-music-card">
+                        <p>Prefer listening in the YouTube Music app? Tap below to open the full playlist there.</p>
+                        <a class="btn-link yt-btn" href="https://music.youtube.com/playlist?list=PLAbP_vS7YA-o" target="_blank" rel="noopener noreferrer">Open in YouTube Music</a>
+                    </div>
+                    <p class="yt-preview-label">Or preview it right here:</p>
+                    <iframe style="border-radius:12px;" title="Ileana D'Cruz Top 50 Hits preview on YouTube"
+                        src="https://www.youtube.com/embed/videoseries?list=PLAbP_vS7YA-o"
+                        width="100%" height="352" frameBorder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen loading="lazy"></iframe>
+                </div>
+
+                <div class="platform-panel" data-panel="amazonmusic">
+                    <div class="amazon-music-card">
+                        <p>Amazon Music doesn't support embedded playlist players, so this one opens directly in Amazon Music.</p>
+                        <a class="btn-link" href="https://music.amazon.in/user-playlists/7cc8422049464aaaa5ce04e2eb8e4e4ci8n0" target="_blank" rel="noopener noreferrer">Open in Amazon Music</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="artist-tracklist">
+            <h2>Underrated Songs from Ileana</h2>
+            <p>These four are easy to miss next to her bigger chartbusters, and they are worth a proper listen.</p>
+            <ul>
+                <li><strong>Tholi Tholiga</strong> — Rechipo. A gentle, easygoing love song that rarely makes anyone's "best of" list.</li>
+                <li><strong>Galain Voddule</strong> — Rechipo. A second pick from the same film, and another one that never got its due.</li>
+                <li><strong>Kalala Kadhal</strong> — Amar Akbar Anthony (2018). From her Telugu comeback film, and a song most people have forgotten.</li>
+                <li><strong>Manasulo Nuvvena</strong> — Bhale Dongalu (2008). A quiet, melodic track from early in her Telugu career.</li>
+            </ul>
+        </section>
+
+        <section class="artist-bio">
+            <h2>Who Is Ileana D'Cruz?</h2>
+            <p>Born on 1 November 1986 in Mumbai and raised in Goa, Ileana D'Cruz began as a model before films found her. Her Telugu debut came with "Devadasu" in 2006, opposite Ram Pothineni, and it won her the Filmfare Award for Best Female Debut (South). The same year she appeared in "Pokiri" with Mahesh Babu, and within a short time she was one of the busiest heroines in Telugu cinema.</p>
+            <p>Her Telugu run includes films like "Jalsa," "Kick" and "Julayi," and she also worked in Tamil, with "Nanban" in 2012. That same year she moved into Hindi with "Barfi!," which broadened her audience well beyond the south. Her Telugu songs, though, are where this playlist lives: bright, romantic numbers that have aged well, and a handful of quieter ones that are worth digging up.</p>
+        </section>
+
+        <div class="whatsapp-banner">
+            <p><i class="bi bi-whatsapp"></i> <span class="wa-long">Follow PlaylistVerse on WhatsApp for new playlist drops</span><span class="wa-short">Follow us on WhatsApp</span></p>
+            <a class="btn-link" href="https://whatsapp.com/channel/0029VaDkrvS6rsQqKtzeWH0n" target="_blank" rel="noopener noreferrer">Follow Channel</a>
+        </div>
+
+        <section>
+
+            <h2>Why This Playlist</h2>
+
+            <p>I made this the way I'd make one for friends. Streaming numbers only tell you what's popular
+                this month, and they miss the songs you only find by watching a film all the way through. So
+                next to the obvious hits you'll find the underrated ones, the kind you end up replaying for
+                weeks after stumbling on them.</p>
+
+            <p>It's fifty songs from Ileana's Telugu films, and I add new ones when they earn their place.
+                You can play it right here on the page, so there's nothing to install.</p>
+
+            <div class="suggest-song">
+                <p>Missing a favourite Ileana D'Cruz song? <a href="mailto:playlistverse.in@gmail.com?subject=Song%20suggestion%3A%20Ileana%20D%27Cruz">Suggest it here</a></p>
+            </div>
+
+        </section>
+
+        <section class="artist-faq">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>Which was Ileana D'Cruz's first Telugu film?</h3>
+                        <p>"Devadasu" (2006), opposite Ram Pothineni. It earned her the Filmfare Award for Best Female Debut (South).</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>What are some underrated Ileana D'Cruz songs?</h3>
+                        <p>"Tholi Tholiga" and "Galain Voddule" from Rechipo, "Kalala Kadhal" from Amar Akbar Anthony, and "Manasulo Nuvvena" from Bhale Dongalu are four that deserve more attention.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>Which other Telugu films did Ileana D'Cruz act in?</h3>
+                        <p>Besides Devadasu, her Telugu films include Pokiri, Jalsa, Kick, Julayi, Bhale Dongalu and Amar Akbar Anthony.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="related-artists">
+
+            <h2>You May Also Like</h2>
+
+            <div class="related-grid" id="relatedGrid">
+
+                <a href="samantha-top-50-hits.html" class="related-card">
+                    <img src="/images/telugu/heroines/samantha.webp" alt="Samantha" loading="lazy">
+                    <h3>Samantha</h3>
+                </a>
+
+                <a href="anushka-shetty-top-50-hits.html" class="related-card">
+                    <img src="/images/telugu/heroines/anushka-shetty.webp" alt="Anushka Shetty" loading="lazy">
+                    <h3>Anushka Shetty</h3>
+                </a>
+
+                <a href="rashmika-mandanna-top-hits.html" class="related-card">
+                    <img src="/images/telugu/heroines/rashmika-mandanna.webp" alt="Rashmika Mandanna" loading="lazy">
+                    <h3>Rashmika Mandanna</h3>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="application/ld+json">
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MusicPlaylist",
+      "name": "Ileana D'Cruz Top 50 Hits",
+      "description": "Ileana D'Cruz's top 50 Telugu songs, including underrated gems, curated by PlaylistVerse.",
+      "url": "https://playlistverse.in/telugu/heroines/ileana-dcruz-top-50-hits.html",
+      "image": "https://playlistverse.in/images/telugu/heroines/ileana-dcruz.webp",
+      "numTracks": "50"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://playlistverse.in/"},
+        {"@type": "ListItem", "position": 2, "name": "Telugu", "item": "https://playlistverse.in/telugu/index.html"},
+        {"@type": "ListItem", "position": 3, "name": "Heroines", "item": "https://playlistverse.in/telugu/heroines/index.html"},
+        {"@type": "ListItem", "position": 4, "name": "Ileana D'Cruz", "item": "https://playlistverse.in/telugu/heroines/ileana-dcruz-top-50-hits.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which was Ileana D'Cruz's first Telugu film?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Devadasu (2006), opposite Ram Pothineni. It earned her the Filmfare Award for Best Female Debut (South)."}
+        },
+        {
+          "@type": "Question",
+          "name": "What are some underrated Ileana D'Cruz songs?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Tholi Tholiga and Galain Voddule from Rechipo, Kalala Kadhal from Amar Akbar Anthony, and Manasulo Nuvvena from Bhale Dongalu are four that deserve more attention."}
+        },
+        {
+          "@type": "Question",
+          "name": "Which other Telugu films did Ileana D'Cruz act in?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Besides Devadasu, her Telugu films include Pokiri, Jalsa, Kick, Julayi, Bhale Dongalu and Amar Akbar Anthony."}
+        }
+      ]
+    }
+  ]
+}
+
+</script>
+
+    <script>
+        (function () {
+            var tabs = document.querySelectorAll(".platform-tab");
+            var panels = document.querySelectorAll(".platform-panel");
+            tabs.forEach(function (tab) {
+                tab.addEventListener("click", function () {
+                    var target = tab.getAttribute("data-tab");
+                    tabs.forEach(function (t) { t.classList.remove("active"); });
+                    panels.forEach(function (p) { p.classList.remove("active"); });
+                    tab.classList.add("active");
+                    document.querySelector('.platform-panel[data-panel="' + target + '"]').classList.add("active");
+                });
+            });
+        })();
+    </script>
+
+    <script>
+        (function () {
+            var grid = document.getElementById("relatedGrid");
+            if (!grid) return;
+            var cards = Array.prototype.slice.call(grid.children);
+            for (var i = cards.length - 1; i > 0; i--) {
+                var j = Math.floor(Math.random() * (i + 1));
+                var tmp = cards[i]; cards[i] = cards[j]; cards[j] = tmp;
+            }
+            cards.forEach(function (c) { grid.appendChild(c); });
+        })();
+    </script>
+
+</body>
+<div id="footer"></div>
+
+<script src="/js/include.js"></script>
+
+</html>
