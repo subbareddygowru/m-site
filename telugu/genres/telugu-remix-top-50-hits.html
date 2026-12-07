@@ -10,7 +10,7 @@
 
     <meta name="description" content="Listen to the top 50 Telugu remix songs on Spotify, curated by PlaylistVerse. Tollywood hits reworked into dance-floor ready remixes.">
 
-    <meta name="keywords" content="Telugu Remix Songs, Tollywood Remix Hits, Telugu DJ Remix, Top 50 Hits, Spotify playlist">
+    <meta name="keywords" content="Telugu Remix Songs, Tollywood Remix Hits, Telugu DJ Remix, Top 50 Hits, Spotify playlist, Karthika Deepam remix, Chirunavve remix, Jalsa remix, Adhurs remix, King remix, Kanukottaro remix">
 
     <meta name="robots" content="index,follow">
 
@@ -22,16 +22,161 @@
 
     <!-- Open Graph -->
 
-    <meta property="og:type" content="website">
+    <meta property="og:type" content="music.playlist">
 
     <meta property="og:title" content="Telugu Remix Top 50 Hits">
 
-    <meta property="og:description" content="Best Tollywood remix songs Spotify playlist.">
+    <meta property="og:description" content="Listen to the top 50 Telugu remix songs on Spotify, curated by PlaylistVerse. Tollywood hits reworked into dance-floor ready remixes.">
 
     <meta property="og:url" content="https://playlistverse.in/telugu/genres/telugu-remix-top-50-hits.html">
 
     <meta property="og:image" content="https://playlistverse.in/images/telugu/genres/telugu-remix-top-50-hits.webp">
 
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Telugu Remix Top 50 Hits | Tollywood Remix Hits">
+    <meta name="twitter:description" content="Listen to the top 50 Telugu remix songs on Spotify, curated by PlaylistVerse. Tollywood hits reworked into dance-floor ready remixes.">
+    <meta name="twitter:image" content="https://playlistverse.in/images/telugu/genres/telugu-remix-top-50-hits.webp">
+    <style>
+        .artist-faq { margin-top: 2.5rem; }
+        .faq-list { counter-reset: faq-counter; margin-top: 1.25rem; }
+        .faq-item {
+            counter-increment: faq-counter;
+            position: relative;
+            display: flex;
+            gap: 1rem;
+            padding: 1.1rem 1.25rem 1.1rem 1.1rem;
+            margin-bottom: 0.9rem;
+            border-left: 3px solid #4f46e5;
+            border-radius: 10px;
+            background: linear-gradient(90deg, rgba(79,70,229,0.06), rgba(6,182,212,0.04));
+        }
+        .faq-item::before {
+            content: counter(faq-counter);
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #4f46e5, #06b6d4);
+            color: #fff;
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+        .faq-body h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
+        .faq-body p { margin: 0; }
+
+        
+        .platform-tabs { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: nowrap; }
+        .platform-tab {
+            flex: 1;
+            border: none;
+            cursor: pointer;
+            padding: 0.55rem 0.6rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.92rem;
+            text-align: center;
+            white-space: nowrap;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+        @media (max-width: 480px) {
+            .platform-tabs { gap: 0.3rem; }
+            .platform-tab { padding: 0.45rem 0.3rem; font-size: 0.68rem; border-radius: 8px; }
+        }
+        .platform-tab[data-tab="spotify"] { color: #1DB954; background: rgba(29,185,84,0.10); }
+        .platform-tab[data-tab="spotify"].active { color: #fff; background: #1DB954; }
+
+        .platform-tab[data-tab="ytmusic"] { color: #FF0000; background: rgba(255,0,0,0.08); }
+        .platform-tab[data-tab="ytmusic"].active { color: #fff; background: #FF0000; }
+
+        .platform-tab[data-tab="amazonmusic"] { color: #00A8E1; background: rgba(0,168,225,0.10); }
+        .platform-tab[data-tab="amazonmusic"].active { color: #fff; background: #00A8E1; }
+
+        .platform-panel { display: none; }
+        .platform-panel.active { display: block; }
+        .amazon-music-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.75rem;
+            padding: 2rem 1.5rem;
+            border-radius: 12px;
+            background: linear-gradient(90deg, rgba(0,168,225,0.08), rgba(0,168,225,0.02));
+            border: 1px solid rgba(0,168,225,0.25);
+        }
+        .amazon-music-card p { margin: 0; }
+        .amazon-music-card a.btn-link {
+            display: inline-block;
+            padding: 0.6rem 1.3rem;
+            border-radius: 8px;
+            background: #00A8E1;
+            color: #fff;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .yt-music-card {
+            background: linear-gradient(90deg, rgba(255,0,0,0.08), rgba(255,0,0,0.02));
+            border: 1px solid rgba(255,0,0,0.25);
+        }
+        .yt-music-card a.btn-link.yt-btn { background: #FF0000; }
+.yt-preview-label {
+            font-size: 0.85rem;
+            color: #6b7280;
+            margin: 0.9rem 0 0.4rem;
+        }
+
+        .whatsapp-banner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            flex-wrap: nowrap;
+            padding: 1.1rem 1.4rem;
+            border-radius: 12px;
+            background: #25D366;
+            margin: 2.5rem 0;
+        }
+        .whatsapp-banner p {
+            margin: 0;
+            flex: 1;
+            min-width: 0;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.98rem;
+        }
+        .whatsapp-banner .wa-short { display: none; }
+        .whatsapp-banner a.btn-link {
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.55rem 1.2rem;
+            border-radius: 999px;
+            background: #fff;
+            color: #128C4A;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        @media (max-width: 600px) {
+            .whatsapp-banner { padding: 0.8rem 0.9rem; gap: 0.6rem; }
+            .whatsapp-banner p { font-size: 0.85rem; }
+            .whatsapp-banner .wa-long { display: none; }
+            .whatsapp-banner .wa-short { display: inline; }
+            .whatsapp-banner a.btn-link { padding: 0.45rem 0.8rem; font-size: 0.8rem; }
+        }
+        .suggest-song {
+            margin: 1.5rem 0 0;
+            padding: 0.9rem 1.1rem;
+            border-radius: 10px;
+            border-left: 3px solid #4f46e5;
+            background: rgba(79,70,229,0.06);
+        }
+        .suggest-song p { margin: 0; }
+        .suggest-song a { color: #4f46e5; font-weight: 600; }
+        </style>
 </head>
 
 <body>
@@ -41,90 +186,133 @@
     <!-- ARTIST PROFILE SECTION -->
     <main class="artist-page-container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="/" aria-label="Home">
-                <i class="bi bi-house-door-fill"></i>
-            </a>
+            <a href="/" aria-label="Home"><i class="bi bi-house-door-fill"></i></a>
             <span>&rsaquo;</span>
-
             <a href="../index.html">Telugu</a>
             <span>&rsaquo;</span>
-
             <a href="index.html">Genres</a>
             <span>&rsaquo;</span>
-
             <span class="current">Telugu Remix</span>
         </nav>
 
-        <!-- Header with Custom Visual -->
         <div class="artist-header">
-            <!-- Drop your image here: images/telugu/genres/telugu-remix-top-50-hits.webp -->
-            <img src="/images/telugu/genres/telugu-remix-top-50-hits.webp" alt="Telugu Remix Top 50 Hits Spotify Playlist"
-                class="artist-cover-image">
-
+            <img src="/images/telugu/genres/telugu-remix-top-50-hits.webp" alt="Telugu Remix Top 50 Hits Spotify Playlist" class="artist-cover-image" width="320" height="320" decoding="async">
             <div class="artist-info">
                 <h1>Telugu Remix Top 50 Hits</h1>
-                <p>I went through Telugu movie albums and handpicked the remix tracks worth hearing — 50 songs
-                    that take familiar Tollywood favorites and give them a dance-floor makeover.
-                </p>
+                <p>I went through Telugu movie albums and handpicked the remix tracks worth hearing — 50 songs that take familiar Tollywood favorites and give them a dance-floor makeover.</p>
             </div>
         </div>
 
-        <!-- SPOTIFY PLAYLIST EMBEDS -->
         <section class="artist-playlists">
-            <h2>Top Playlists</h2>
+            <h2>Listen Now</h2>
 
-            <div class="grid">
+            <div class="card">
+                <h3>&#127925; Telugu Remix Top 50 Hits | Tollywood Remix Hits</h3>
 
-                <div class="card">
-                    <h3>&#127925; Telugu Remix Top 50 Hits | Tollywood Remix Hits</h3>
-                    <iframe style="border-radius:12px" title="Telugu Remix Top 50 Hits | Tollywood Remix Hits"
-                        src="https://open.spotify.com/embed/playlist/3ReQgsCzYIrYBvgtTNFEry" width="100%" height="352"
-                        frameBorder="0" allowfullscreen=""
-                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                        loading="lazy"></iframe>
+                <div class="platform-tabs" role="tablist">
+                    <button type="button" class="platform-tab active" data-tab="spotify">Spotify</button>
+                    <button type="button" class="platform-tab" data-tab="ytmusic">YouTube Music</button>
+                    <button type="button" class="platform-tab" data-tab="amazonmusic">Amazon Music</button>
                 </div>
 
+                <div class="platform-panel active" data-panel="spotify">
+                    <iframe title="Telugu Remix Top 50 Hits | Tollywood Remix Hits on Spotify" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/3ReQgsCzYIrYBvgtTNFEry" width="100%" height="352" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+
+                <div class="platform-panel" data-panel="ytmusic">
+                    <div class="amazon-music-card yt-music-card">
+                        <p>Prefer listening in the YouTube Music app? Tap below to open the full playlist there.</p>
+                        <a class="btn-link yt-btn" href="https://music.youtube.com/playlist?list=PLfZLbYjHcAVY" target="_blank" rel="noopener noreferrer">Open in YouTube Music</a>
+                    </div>
+                    <p class="yt-preview-label">Or preview it right here:</p>
+                    <iframe style="border-radius:12px;" title="Telugu Remix Top 50 Hits preview on YouTube"
+                        src="https://www.youtube.com/embed/videoseries?list=PLfZLbYjHcAVY"
+                        width="100%" height="352" frameBorder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen loading="lazy"></iframe>
+                </div>
+
+                <div class="platform-panel" data-panel="amazonmusic">
+                    <div class="amazon-music-card">
+                        <p>Amazon Music doesn't support embedded playlist players, so this one opens directly in Amazon Music.</p>
+                        <a class="btn-link" href="https://music.amazon.in/user-playlists/5a0550a8799b4bb291e560ae401dc1eai8n0" target="_blank" rel="noopener noreferrer">Open in Amazon Music</a>
+                    </div>
+                </div>
             </div>
         </section>
+
+        <section class="about-artist">
+            <h2>About this Playlist</h2>
+            <p>Remix albums in Tollywood are hit or miss — most movie soundtracks have one or two remix tracks worth keeping and a few that don't land at all. I went through the remix tracks across Telugu movie albums and picked out the ones that actually work, so this playlist skips the filler and sticks to the versions worth playing.</p>
+        </section>
+
+        <section class="artist-tracklist">
+            <h2>Remixes to Look Out For</h2>
+            <p>A few remixes that stand out in this playlist:</p>
+            <ul>
+                <li><strong>Karthika Deepam Remix</strong> — a remix of the Karthika Deepam serial song, with a remix of the Pinni serial song blended into the middle of the track.</li>
+                <li><strong>Chirunavve Remix</strong> — the remix of "Chirunavve" from Prema Kavali.</li>
+                <li><strong>Jalsa Remix</strong> — a dance-floor remix from Jalsa.</li>
+                <li><strong>Adhurs Remix</strong> — a high-energy remix from Adhurs.</li>
+                <li><strong>King Remix</strong> — a party-ready remix from King.</li>
+                <li><strong>Kanukottaro Remix</strong> — a high-energy remix that turns the original into a dance-floor track.</li>
+            </ul>
+        </section>
+
+        <div class="whatsapp-banner">
+            <p><i class="bi bi-whatsapp"></i> <span class="wa-long">Follow PlaylistVerse on WhatsApp for new playlist drops</span><span class="wa-short">Follow us on WhatsApp</span></p>
+            <a class="btn-link" href="https://whatsapp.com/channel/0029VaDkrvS6rsQqKtzeWH0n" target="_blank" rel="noopener noreferrer">Follow Channel</a>
+        </div>
 
         <section>
 
             <h2>Why Listen to this Playlist?</h2>
 
-            <ul>
+            <p>Streaming numbers only tell you what's popular this month. Here the focus is on remixes that keep the heart of the original and add real energy, the kind you can play at a party, on a road trip or in the gym without skipping.</p>
 
-                <li>50 handpicked Tollywood remix tracks</li>
+            <p>It's 50 handpicked Tollywood remix tracks, and I add new ones when they earn their place. You can play it right here on the page, so there's nothing to install.</p>
 
-                <li>Familiar songs with a fresh, high-energy twist</li>
-
-                <li>Perfect for parties and workouts</li>
-
-                <li>High quality Spotify playlist</li>
-
-                <li>Regularly updated</li>
-
-            </ul>
+            <div class="suggest-song">
+                <p>Missing a favourite Telugu remix? <a href="mailto:playlistverse.in@gmail.com?subject=Song%20suggestion%3A%20Telugu%20Remix">Suggest it here</a></p>
+            </div>
 
         </section>
 
-        <section class="about-artist">
-
-            <h2>About this Playlist</h2>
-
-            <p>
-                Remix albums in Tollywood are hit or miss — most movie soundtracks have one or two remix
-                tracks worth keeping and a few that don't land at all. I went through the remix tracks across
-                Telugu movie albums and picked out the ones that actually work, so this playlist skips the
-                filler and sticks to the versions worth playing.
-            </p>
-
+        <section class="artist-faq">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>What is a Telugu remix song?</h3>
+                        <p>A Telugu remix takes an existing Tollywood song and reworks it with new beats, production or tempo, usually to make it better suited to parties, clubs and workouts.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>What is the difference between a remix and a DJ folk song?</h3>
+                        <p>A remix reworks an existing film song, while a DJ folk song gives a folk or private-album tune a club-style beat. This page covers remixes, and the DJ folk playlist is linked below.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>Is this playlist suitable for parties and workouts?</h3>
+                        <p>Yes. The tracks are chosen for their energy, so the playlist works for parties, road trips and workouts.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>How often is the playlist updated?</h3>
+                        <p>PlaylistVerse adds new remixes when they earn their place, so the playlist keeps growing.</p>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <section class="related-artists">
 
             <h2>You May Also Like</h2>
 
-            <div class="related-grid">
+            <div class="related-grid" id="relatedGrid">
                 <a href="telugu-dj-folk-songs-top-100-hits.html" class="related-card">
                     <img src="/images/telugu/genres/telugu-dj-folk-songs-top-100-hits.webp" alt="Telugu DJ Folk Songs" loading="lazy">
                     <h3>Telugu DJ Folk Songs</h3>
@@ -137,25 +325,46 @@
                     <img src="/images/telugu/moods/telugu-mass-songs-top-100-hits.webp" alt="Telugu Mass Songs" loading="lazy">
                     <h3>Telugu Mass Songs</h3>
                 </a>
+                <a href="/hindi/genres/hindi-mashup-hits.html" class="related-card">
+                    <img src="/images/hindi/genres/hindi-mashup-hits.webp" alt="Hindi Mashup Hits" loading="lazy">
+                    <h3>Hindi Mashup Hits</h3>
+                </a>
             </div>
 
         </section>
 
     </main>
 
-    <script type="application/ld+json">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MusicPlaylist","name":"Telugu Remix Top 50 Hits | Tollywood Remix Hits","description":"Listen to the top 50 Telugu remix songs on Spotify, curated by PlaylistVerse. Tollywood hits reworked into dance-floor ready remixes.","url":"https://playlistverse.in/telugu/genres/telugu-remix-top-50-hits.html","image":"https://playlistverse.in/images/telugu/genres/telugu-remix-top-50-hits.webp","numTracks":"50"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://playlistverse.in/"},{"@type":"ListItem","position":2,"name":"Telugu","item":"https://playlistverse.in/telugu/index.html"},{"@type":"ListItem","position":3,"name":"Genres","item":"https://playlistverse.in/telugu/genres/index.html"},{"@type":"ListItem","position":4,"name":"Telugu Remix","item":"https://playlistverse.in/telugu/genres/telugu-remix-top-50-hits.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a Telugu remix song?","acceptedAnswer":{"@type":"Answer","text":"A Telugu remix takes an existing Tollywood song and reworks it with new beats, production or tempo, usually to make it better suited to parties, clubs and workouts."}},{"@type":"Question","name":"What is the difference between a remix and a DJ folk song?","acceptedAnswer":{"@type":"Answer","text":"A remix reworks an existing film song, while a DJ folk song gives a folk or private-album tune a club-style beat. This page covers remixes, and the DJ folk playlist is linked below."}},{"@type":"Question","name":"Is this playlist suitable for parties and workouts?","acceptedAnswer":{"@type":"Answer","text":"Yes. The tracks are chosen for their energy, so the playlist works for parties, road trips and workouts."}},{"@type":"Question","name":"How often is the playlist updated?","acceptedAnswer":{"@type":"Answer","text":"PlaylistVerse adds new remixes when they earn their place, so the playlist keeps growing."}}]}]}</script>
 
-{
- "@context":"https://schema.org",
- "@type":"MusicPlaylist",
- "name":"Telugu Remix Top 50 Hits | Tollywood Remix Hits",
- "description":"Best Tollywood remix songs Spotify playlist.",
- "url":"https://playlistverse.in/telugu/genres/telugu-remix-top-50-hits.html",
- "image":"https://playlistverse.in/images/telugu/genres/telugu-remix-top-50-hits.webp",
- "numTracks":"50"
-}
+    <script>
+        (function () {
+            var tabs = document.querySelectorAll(".platform-tab");
+            var panels = document.querySelectorAll(".platform-panel");
+            tabs.forEach(function (tab) {
+                tab.addEventListener("click", function () {
+                    var target = tab.getAttribute("data-tab");
+                    tabs.forEach(function (t) { t.classList.remove("active"); });
+                    panels.forEach(function (p) { p.classList.remove("active"); });
+                    tab.classList.add("active");
+                    document.querySelector('.platform-panel[data-panel="' + target + '"]').classList.add("active");
+                });
+            });
+        })();
+    </script>
 
-</script>
+    <script>
+        (function () {
+            var grid = document.getElementById("relatedGrid");
+            if (!grid) return;
+            var cards = Array.prototype.slice.call(grid.children);
+            for (var i = cards.length - 1; i > 0; i--) {
+                var j = Math.floor(Math.random() * (i + 1));
+                var tmp = cards[i]; cards[i] = cards[j]; cards[j] = tmp;
+            }
+            cards.forEach(function (c) { grid.appendChild(c); });
+        })();
+    </script>
 
 </body>
 <div id="footer"></div>
