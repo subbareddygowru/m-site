@@ -7,141 +7,367 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
     <title>Lata Mangeshkar Evergreen Top 100 Hits Playlist | PlaylistVerse</title>
-
-    <meta name="description"
-        content="Listen to the best Lata Mangeshkar Hindi songs on Spotify. Enjoy their evergreen top 100 hits, curated by PlaylistVerse.">
-
-    <meta name="keywords"
-        content="Lata Mangeshkar songs, Lata Mangeshkar Spotify playlist, Lata Mangeshkar Hindi songs, Lata Mangeshkar Bollywood hits, Lata Mangeshkar top songs">
-
+    <meta name="description" content="Listen to Lata Mangeshkar's top 100 Hindi songs on Spotify, from Mahal and Mughal-E-Azam to Dilwale Dulhania Le Jayenge, curated by PlaylistVerse.">
+    <meta name="keywords" content="Lata Mangeshkar songs, Lata Mangeshkar Spotify playlist, Lata Mangeshkar Hindi songs, Lata Mangeshkar Bollywood hits, Lata Mangeshkar top songs, Who is Lata Mangeshkar">
     <meta name="robots" content="index,follow">
-
     <link rel="canonical" href="https://playlistverse.in/hindi/singers/lata-mangeshkar-top-100-hits.html">
-
     <link rel="stylesheet" href="/style.css">
-
     <link rel="icon" href="/favicon.webp">
-
-    <!-- Open Graph -->
-
-    <meta property="og:type" content="website">
-
+    <meta property="og:type" content="music.playlist">
     <meta property="og:title" content="Lata Mangeshkar Evergreen Top 100 Hits">
-
-    <meta property="og:description" content="Best Lata Mangeshkar Spotify playlist with top Hindi hits.">
-
+    <meta property="og:description" content="Listen to Lata Mangeshkar's top 100 Hindi songs on Spotify, from Mahal and Mughal-E-Azam to Dilwale Dulhania Le Jayenge, curated by PlaylistVerse.">
     <meta property="og:url" content="https://playlistverse.in/hindi/singers/lata-mangeshkar-top-100-hits.html">
-
     <meta property="og:image" content="https://playlistverse.in/images/hindi/singers/lata-mangeshkar.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lata Mangeshkar Evergreen Top 100 Hits">
+    <meta name="twitter:description" content="Listen to Lata Mangeshkar's top 100 Hindi songs on Spotify, from Mahal and Mughal-E-Azam to Dilwale Dulhania Le Jayenge, curated by PlaylistVerse.">
+    <meta name="twitter:image" content="https://playlistverse.in/images/hindi/singers/lata-mangeshkar.webp">
+    <style>
+        .artist-faq { margin-top: 2.5rem; }
+        .faq-list { counter-reset: faq-counter; margin-top: 1.25rem; }
+        .faq-item {
+            counter-increment: faq-counter;
+            position: relative;
+            display: flex;
+            gap: 1rem;
+            padding: 1.1rem 1.25rem 1.1rem 1.1rem;
+            margin-bottom: 0.9rem;
+            border-left: 3px solid #4f46e5;
+            border-radius: 10px;
+            background: linear-gradient(90deg, rgba(79,70,229,0.06), rgba(6,182,212,0.04));
+        }
+        .faq-item::before {
+            content: counter(faq-counter);
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #4f46e5, #06b6d4);
+            color: #fff;
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+        .faq-body h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
+        .faq-body p { margin: 0; }
 
+        
+        .platform-tabs { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: nowrap; }
+        .platform-tab {
+            flex: 1;
+            border: none;
+            cursor: pointer;
+            padding: 0.55rem 0.6rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.92rem;
+            text-align: center;
+            white-space: nowrap;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+        @media (max-width: 480px) {
+            .platform-tabs { gap: 0.3rem; }
+            .platform-tab { padding: 0.45rem 0.3rem; font-size: 0.68rem; border-radius: 8px; }
+        }
+        .platform-tab[data-tab="spotify"] { color: #1DB954; background: rgba(29,185,84,0.10); }
+        .platform-tab[data-tab="spotify"].active { color: #fff; background: #1DB954; }
+
+        .platform-tab[data-tab="ytmusic"] { color: #FF0000; background: rgba(255,0,0,0.08); }
+        .platform-tab[data-tab="ytmusic"].active { color: #fff; background: #FF0000; }
+
+        .platform-tab[data-tab="amazonmusic"] { color: #00A8E1; background: rgba(0,168,225,0.10); }
+        .platform-tab[data-tab="amazonmusic"].active { color: #fff; background: #00A8E1; }
+
+        .platform-panel { display: none; }
+        .platform-panel.active { display: block; }
+        .amazon-music-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.75rem;
+            padding: 2rem 1.5rem;
+            border-radius: 12px;
+            background: linear-gradient(90deg, rgba(0,168,225,0.08), rgba(0,168,225,0.02));
+            border: 1px solid rgba(0,168,225,0.25);
+        }
+        .amazon-music-card p { margin: 0; }
+        .amazon-music-card a.btn-link {
+            display: inline-block;
+            padding: 0.6rem 1.3rem;
+            border-radius: 8px;
+            background: #00A8E1;
+            color: #fff;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .yt-music-card {
+            background: linear-gradient(90deg, rgba(255,0,0,0.08), rgba(255,0,0,0.02));
+            border: 1px solid rgba(255,0,0,0.25);
+        }
+        .yt-music-card a.btn-link.yt-btn { background: #FF0000; }
+.yt-preview-label {
+            font-size: 0.85rem;
+            color: #6b7280;
+            margin: 0.9rem 0 0.4rem;
+        }
+
+        .whatsapp-banner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            flex-wrap: nowrap;
+            padding: 1.1rem 1.4rem;
+            border-radius: 12px;
+            background: #25D366;
+            margin: 2.5rem 0;
+        }
+        .whatsapp-banner p {
+            margin: 0;
+            flex: 1;
+            min-width: 0;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.98rem;
+        }
+        .whatsapp-banner .wa-short { display: none; }
+        .whatsapp-banner a.btn-link {
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.55rem 1.2rem;
+            border-radius: 999px;
+            background: #fff;
+            color: #128C4A;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        @media (max-width: 600px) {
+            .whatsapp-banner { padding: 0.8rem 0.9rem; gap: 0.6rem; }
+            .whatsapp-banner p { font-size: 0.85rem; }
+            .whatsapp-banner .wa-long { display: none; }
+            .whatsapp-banner .wa-short { display: inline; }
+            .whatsapp-banner a.btn-link { padding: 0.45rem 0.8rem; font-size: 0.8rem; }
+        }
+        .suggest-song {
+            margin: 1.5rem 0 0;
+            padding: 0.9rem 1.1rem;
+            border-radius: 10px;
+            border-left: 3px solid #4f46e5;
+            background: rgba(79,70,229,0.06);
+        }
+        .suggest-song p { margin: 0; }
+        .suggest-song a { color: #4f46e5; font-weight: 600; }
+    
+        .section-title-row { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 0.5rem; }
+        .section-title-row h2 { margin: 0; }
+        .spotify-btn { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.5rem 1.1rem; border-radius: 999px; background: #1DB954; color: #fff; font-weight: 700; font-size: 0.9rem; text-decoration: none; white-space: nowrap; }
+        .spotify-btn:hover { background: #17a34a; }
+        .top10-list { margin: 0.75rem 0 0; padding-left: 1.4rem; }
+        .top10-list li { margin-bottom: 0.7rem; }
+        .trivia-list { margin: 0.75rem 0 0; padding-left: 1.2rem; }
+        .trivia-list li { margin-bottom: 0.65rem; }
+
+    </style>
 </head>
 
 <body>
-    <!-- Nav Bar -->
     <div id="header"></div>
 
-    <!-- ARTIST PROFILE SECTION -->
     <main class="artist-page-container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="/" aria-label="Home">
-                <i class="bi bi-house-door-fill"></i>
-            </a>
+            <a href="/" aria-label="Home"><i class="bi bi-house-door-fill"></i></a>
             <span>&rsaquo;</span>
-
             <a href="../index.html">Hindi</a>
             <span>&rsaquo;</span>
-
             <a href="index.html">Singers</a>
             <span>&rsaquo;</span>
-
             <span class="current">Lata Mangeshkar</span>
         </nav>
 
-        <!-- Artist Header with Custom Visual -->
         <div class="artist-header">
-            <!-- Drop your artist image here: images/hindi/singers/lata-mangeshkar.webp -->
-            <img src="/images/hindi/singers/lata-mangeshkar.webp" alt="Lata Mangeshkar Top Hits Spotify Playlist"
-                class="artist-cover-image">
-
+            <img src="/images/hindi/singers/lata-mangeshkar.webp" alt="Lata Mangeshkar Top Hits Spotify Playlist" class="artist-cover-image" width="320" height="320" decoding="async">
             <div class="artist-info">
-                <h1>Lata Mangeshkar</h1>
-                <p>She was 13 when her father died and she became the sole breadwinner for her family — and somehow that led to seven decades of recording and a voice that basically became synonymous with Indian cinema itself. Bharat Ratna in 2001, first Indian to ever perform at the Royal Albert Hall back in 1974. "Nightingale of India" doesn't even cover it, honestly.
-                </p>
+                <h1>Lata Mangeshkar — 100 Evergreen Hindi Hits</h1>
+                <p>She was 13 when her father died and she became the sole breadwinner for her family, and that led to seven decades of recording and a voice that became synonymous with Indian cinema. Bharat Ratna in 2001, and the "Nightingale of India" to millions of listeners. This playlist gathers 100 of her songs.</p>
             </div>
         </div>
 
-        <!-- SPOTIFY PLAYLIST EMBEDS -->
         <section class="artist-playlists">
-            <h2>Top Playlists</h2>
+            <h2>Listen Now</h2>
 
-            <!-- Reusing your existing grid CSS for consistency -->
-            <div class="grid">
+            <div class="card">
+                <h3>🔥 Lata Mangeshkar Hindi Hits</h3>
 
-                <div class="card">
-                    <h3>🔥 Lata Mangeshkar Hindi Hits</h3>
-                    <iframe style="border-radius:12px" title="Lata Mangeshkar Hindi Hits"
+                <div class="platform-tabs" role="tablist">
+                    <button type="button" class="platform-tab active" data-tab="spotify">Spotify</button>
+                    <!-- TODO: enable once links are available
+                    <button type="button" class="platform-tab" data-tab="ytmusic">YouTube Music</button>
+                    <button type="button" class="platform-tab" data-tab="amazonmusic">Amazon Music</button>
+                    -->
+                </div>
+
+                <div class="platform-panel active" data-panel="spotify">
+                    <iframe style="border-radius:12px" title="Lata Mangeshkar Hindi Hits on Spotify"
                         src="https://open.spotify.com/embed/playlist/0kzAzj7mAMUDDmPVcCRJv6" width="100%" height="352"
-                        frameBorder="0" allowfullscreen=""
+                        frameborder="0" allowfullscreen=""
                         allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
                         loading="lazy"></iframe>
                 </div>
 
+                <!-- TODO: YouTube Music and Amazon Music panels (copy from the Chiranjeevi page, change links) -->
             </div>
         </section>
 
+        <section class="artist-tracklist">
+            <div class="section-title-row">
+                <h2>Top 10 Songs of Lata Mangeshkar's Career</h2>
+                <a class="spotify-btn" href="https://open.spotify.com/playlist/0kzAzj7mAMUDDmPVcCRJv6" target="_blank" rel="noopener noreferrer"><i class="bi bi-spotify"></i> Listen on Spotify</a>
+            </div>
+            <ol class="top10-list">
+                <li><strong>Aayega Aanewaala</strong> — Mahal (1949). Composed by Khemchand Prakash, the song that made her a household name.</li>
+                <li><strong>Pyar Kiya To Darna Kya</strong> — Mughal-E-Azam (1960). Composed by Naushad and still one of Hindi cinema's most loved songs.</li>
+                <li><strong>Ajeeb Dastan Hai Yeh</strong> — Dil Apna Aur Preet Parai (1960). Composed by Shankar-Jaikishan.</li>
+                <li><strong>Lag Jaa Gale</strong> — Woh Kaun Thi? (1964). A timeless melody composed by Madan Mohan.</li>
+                <li><strong>Aye Mere Watan Ke Logo</strong> — composed by C. Ramchandra with words by Kavi Pradeep, sung in front of Jawaharlal Nehru on 27 January 1963.</li>
+                <li><strong>Is Mod Se Jate Hain</strong> — Aandhi (1975). Composed by R. D. Burman and sung with Kishore Kumar.</li>
+                <li><strong>Tujhse Naraz Nahi Zindagi</strong> — Masoom (1983). Composed by R. D. Burman.</li>
+                <li><strong>Mere Khwabon Mein</strong> — Dilwale Dulhania Le Jayenge (1995). Composed by Jatin-Lalit.</li>
+                <li><strong>Jiya Jale</strong> — Dil Se.. (1998). Composed by <a href="../music-directors/ar-rahman-top-50-hits.html">A. R. Rahman</a>, the start of her work with him.</li>
+                <li><strong>Tere Liye</strong> — Veer-Zaara (2004). A Madan Mohan composition sung with Roop Kumar Rathod.</li>
+            </ol>
+            <p style="margin-top:0.9rem"><em>Her catalogue is huge, so any top 10 is a personal pick. These are ten songs listeners return to most, across six decades.</em></p>
+        </section>
+
+        <section class="artist-bio">
+            <h2>Who Is Lata Mangeshkar?</h2>
+            <p>Born on 28 September 1929 in Indore, Lata Mangeshkar grew up in a family of musicians. Her father, Deenanath Mangeshkar, died in 1942 when she was 13, and she began working in films to support her family. Her siblings Asha Bhosle, Usha, Meena and Hridaynath Mangeshkar also became well-known names in Indian music. "Dil Mera Toda" from <em>Majboor</em> (1948) was an early breakthrough, and "Aayega Aanewaala" from <em>Mahal</em> (1949) made her a household name.</p>
+            <p>Over seven decades she recorded for generations of composers and heroines. She performed at London's Royal Albert Hall in 1974, received the Dadasaheb Phalke Award in 1989, won three National Film Awards for Best Female Playback Singer, and was awarded the Bharat Ratna, India's highest civilian honour, in 2001. She passed away in Mumbai on 6 February 2022, aged 92, and her songs remain some of the most played in Hindi film music.</p>
+        </section>
+
+        <section class="artist-tracklist">
+            <h2>Lata Mangeshkar Trivia</h2>
+            <ul class="trivia-list">
+                <li><strong>Her birth name was Hema.</strong> She was later renamed Lata after Latika, a character in her father's play.</li>
+                <li><strong>She acted before she sang.</strong> At the age of five she performed in her father's Marathi musical plays.</li>
+                <li><strong>Her first school day was her last.</strong> She left because she was not allowed to bring her sister Asha along.</li>
+                <li><strong>Her first recordings were in Marathi and Hindi.</strong> Her first Marathi song was "Natali Chaitraachi Navalaai" for <em>Pahili Mangalaa-gaur</em> (1942), and her first Hindi film song was for <em>Gajaabhaau</em> (1943).</li>
+                <li><strong>She recorded in over thirty-six Indian languages,</strong> including 185 Bengali songs.</li>
+                <li><strong>She once held a Guinness World Record.</strong> In 1974 Guinness listed her as the most recorded artist, with more than 25,000 songs in 20 Indian languages. The entry was dropped in 1991 and the figure has been disputed.</li>
+                <li><strong>She was also a composer.</strong> Under the name Anand Ghan she composed music for Marathi films in the 1960s, such as <em>Sadhi Manase</em>.</li>
+                <li><strong>She produced four films:</strong> <em>Vaadal</em> (1953), <em>Jhaanjhar</em> (1953), <em>Kanchan Ganga</em> (1955) and <em>Lekin...</em> (1990).</li>
+                <li><strong>A famous partnership.</strong> She sang over 700 songs for Laxmikant-Pyarelal across 35 years.</li>
+                <li><strong>Honours.</strong> Padma Bhushan (1969), Dadasaheb Phalke Award (1989), Padma Vibhushan (1999) and the Bharat Ratna (2001), where she was only the second singer to receive it.</li>
+            </ul>
+        </section>
+
+        <div class="whatsapp-banner">
+            <p><i class="bi bi-whatsapp"></i> <span class="wa-long">Follow PlaylistVerse on WhatsApp for new playlist drops</span><span class="wa-short">Follow us on WhatsApp</span></p>
+            <a class="btn-link" href="https://whatsapp.com/channel/0029VaDkrvS6rsQqKtzeWH0n" target="_blank" rel="noopener noreferrer">Follow Channel</a>
+        </div>
+
         <section>
 
-            <h2>Why Listen to this Playlist?</h2>
+            <h2>Why This Playlist</h2>
 
-            <ul>
+            <p>I handpicked the best songs of her career, and I tried my best to listen to all of her songs along the way.</p>
 
-                <li>100 handpicked songs</li>
+            <p>It's 100 songs from Lata Mangeshkar's long career, and I add new ones when they earn their place. You can play it right here on the page, so there's nothing to install.</p>
 
-                <li>Best Lata Mangeshkar hits</li>
-
-                <li>High quality Spotify playlist</li>
-
-                <li>Regularly updated</li>
-
-            </ul>
+            <div class="suggest-song">
+                <p>Missing a favourite Lata Mangeshkar song? <a href="mailto:playlistverse.in@gmail.com?subject=Song%20suggestion%3A%20Lata%20Mangeshkar">Suggest it here</a></p>
+            </div>
 
         </section>
 
+        <section class="artist-faq">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>When was Lata Mangeshkar born?</h3>
+                        <p>Lata Mangeshkar was born on 28 September 1929 in Indore and passed away on 6 February 2022 in Mumbai, aged 92.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>Which songs made Lata Mangeshkar famous?</h3>
+                        <p>Her early hits include "Dil Mera Toda" from Majboor (1948) and "Aayega Aanewaala" from Mahal (1949), which are among the songs that defined her rise.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>What awards did Lata Mangeshkar win?</h3>
+                        <p>She received the Dadasaheb Phalke Award in 1989 and India's highest civilian honour, the Bharat Ratna, in 2001, and won three National Film Awards for Best Female Playback Singer.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>Which patriotic song is Lata Mangeshkar best known for?</h3>
+                        <p>"Aye Mere Watan Ke Logo", composed by C. Ramchandra with words by Kavi Pradeep, which she sang on 27 January 1963 in front of Prime Minister Jawaharlal Nehru.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section class="related-artists">
-
             <h2>You May Also Like</h2>
-
-            <div class="related-grid">
-
+            <div class="related-grid" id="relatedGrid">
                 <a href="atif-aslam-top-100-hits.html" class="related-card">
                     <img src="/images/hindi/singers/atif-aslam.webp" alt="Atif Aslam" loading="lazy">
                     <h3>Atif Aslam</h3>
                 </a>
-
                 <a href="kailash-kher-top-50-hits.html" class="related-card">
                     <img src="/images/hindi/singers/kailash-kher.webp" alt="Kailash Kher" loading="lazy">
                     <h3>Kailash Kher</h3>
                 </a>
-
+                <a href="alka-yagnik-top-100-hits.html" class="related-card">
+                    <img src="/images/hindi/singers/alka-yagnik.webp" alt="Alka Yagnik" loading="lazy">
+                    <h3>Alka Yagnik</h3>
+                </a>
+                <a href="kumar-sanu-top-50-hits.html" class="related-card">
+                    <img src="/images/hindi/singers/kumar-sanu.webp" alt="Kumar Sanu" loading="lazy">
+                    <h3>Kumar Sanu</h3>
+                </a>
             </div>
-
         </section>
 
     </main>
 
-    <script type="application/ld+json">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MusicPlaylist","name":"Lata Mangeshkar Evergreen Top 100 Hits","description":"Listen to Lata Mangeshkar's top 100 Hindi songs on Spotify, from Mahal and Mughal-E-Azam to Dilwale Dulhania Le Jayenge, curated by PlaylistVerse.","url":"https://playlistverse.in/hindi/singers/lata-mangeshkar-top-100-hits.html","image":"https://playlistverse.in/images/hindi/singers/lata-mangeshkar.webp","numTracks":"100"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://playlistverse.in/"},{"@type":"ListItem","position":2,"name":"Hindi","item":"https://playlistverse.in/hindi/index.html"},{"@type":"ListItem","position":3,"name":"Singers","item":"https://playlistverse.in/hindi/singers/index.html"},{"@type":"ListItem","position":4,"name":"Lata Mangeshkar","item":"https://playlistverse.in/hindi/singers/lata-mangeshkar-top-100-hits.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When was Lata Mangeshkar born?","acceptedAnswer":{"@type":"Answer","text":"Lata Mangeshkar was born on 28 September 1929 in Indore and passed away on 6 February 2022 in Mumbai, aged 92."}},{"@type":"Question","name":"Which songs made Lata Mangeshkar famous?","acceptedAnswer":{"@type":"Answer","text":"Her early hits include \"Dil Mera Toda\" from Majboor (1948) and \"Aayega Aanewaala\" from Mahal (1949), which are among the songs that defined her rise."}},{"@type":"Question","name":"What awards did Lata Mangeshkar win?","acceptedAnswer":{"@type":"Answer","text":"She received the Dadasaheb Phalke Award in 1989 and India's highest civilian honour, the Bharat Ratna, in 2001, and won three National Film Awards for Best Female Playback Singer."}},{"@type":"Question","name":"Which patriotic song is Lata Mangeshkar best known for?","acceptedAnswer":{"@type":"Answer","text":"\"Aye Mere Watan Ke Logo\", composed by C. Ramchandra with words by Kavi Pradeep, which she sang on 27 January 1963 in front of Prime Minister Jawaharlal Nehru."}}]}]}</script>
 
-{
- "@context":"https://schema.org",
- "@type":"MusicPlaylist",
- "name":"Lata Mangeshkar Evergreen Top 100 Hits",
- "description":"Best Lata Mangeshkar Hindi songs playlist",
- "url":"https://playlistverse.in/hindi/singers/lata-mangeshkar-top-100-hits.html",
- "image":"https://playlistverse.in/images/hindi/singers/lata-mangeshkar.webp",
- "numTracks":"100"
-}
+    <script>
+        (function () {
+            var tabs = document.querySelectorAll(".platform-tab");
+            var panels = document.querySelectorAll(".platform-panel");
+            tabs.forEach(function (tab) {
+                tab.addEventListener("click", function () {
+                    var target = tab.getAttribute("data-tab");
+                    tabs.forEach(function (t) { t.classList.remove("active"); });
+                    panels.forEach(function (p) { p.classList.remove("active"); });
+                    tab.classList.add("active");
+                    document.querySelector('.platform-panel[data-panel="' + target + '"]').classList.add("active");
+                });
+            });
+        })();
+    </script>
 
-</script>
+    <script>
+        (function () {
+            var grid = document.getElementById("relatedGrid");
+            if (!grid) return;
+            var cards = Array.prototype.slice.call(grid.children);
+            for (var i = cards.length - 1; i > 0; i--) {
+                var j = Math.floor(Math.random() * (i + 1));
+                var tmp = cards[i]; cards[i] = cards[j]; cards[j] = tmp;
+            }
+            cards.forEach(function (c) { grid.appendChild(c); });
+        })();
+    </script>
 
 </body>
 <div id="footer"></div>
