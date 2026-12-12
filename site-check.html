@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>Site check</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#111;color:#eee;margin:0;padding:16px;font-size:15px;line-height:1.5}
+h1{font-size:1.2rem;margin:0 0 4px}
+.row{border:1px solid #333;border-radius:10px;padding:10px 12px;margin:10px 0;background:#1a1a1a}
+.ok{color:#4ade80;font-weight:700}.bad{color:#f87171;font-weight:700}.warn{color:#fbbf24;font-weight:700}
+code{color:#93c5fd;word-break:break-all}
+small{color:#9ca3af}
+</style>
+</head>
+<body>
+<h1>PlaylistVerse site check</h1>
+<small>Open this on the same phone and send me a screenshot of the whole page.</small>
+<div id="out"></div>
+<div id="header"></div><div id="footer"></div>
+<script>
+var out = document.getElementById("out");
+function row(label, status, detail){
+  var d = document.createElement("div"); d.className = "row";
+  d.innerHTML = "<span class='" + status + "'>" + (status==="ok"?"OK":status==="bad"?"PROBLEM":"CHECK") + "</span> &nbsp;<b>" + label + "</b><br><small>" + (detail||"") + "</small>";
+  out.appendChild(d);
+}
+var errors = [];
+window.addEventListener("error", function(e){ errors.push((e.message||"error") + " @ " + (e.filename||"").split("/").pop() + ":" + e.lineno); });
+async function get(url){
+  try { var r = await fetch(url, {cache:"no-store"}); var t = await r.text(); return {ok:r.ok, status:r.status, type:r.headers.get("content-type")||"", text:t}; }
+  catch(e){ return {ok:false, status:"network error", type:"", text:""}; }
+}
+(async function(){
+  row("This page's browser", "ok", navigator.userAgent + "<br>Window width: " + innerWidth + "px (the bottom bar only shows at 768px or less)");
+  row("Service worker", ("serviceWorker" in navigator) ? "ok" : "warn", ("serviceWorker" in navigator) ? "supported" : "not supported");
+
+  var inc = await get("/js/include.js");
+  var incOk = inc.ok && /javascript|text\/plain|octet/.test(inc.type) && inc.text.indexOf("fetch(\"/includes/header.html\")") > -1;
+  row("/js/include.js", incOk ? "ok" : "bad", "HTTP " + inc.status + ", " + inc.text.length + " bytes, type: " + inc.type +
+      "<br>Has header loader: " + (inc.text.indexOf("/includes/header.html")>-1) +
+      "<br>Has NEW bottom bar code: " + (inc.text.indexOf("setupBottomBar")>-1) +
+      "<br>Bottom bar is crash-safe (newest version): " + (inc.text.indexOf("Bottom bar failed to load")>-1) +
+      (inc.ok && inc.text.trim().charAt(0)==="<" ? "<br><b>This is an HTML page, not JavaScript.</b>" : ""));
+
+  var hd = await get("/includes/header.html");
+  row("/includes/header.html", hd.ok && hd.text.indexOf("navbar")>-1 ? "ok" : "bad", "HTTP " + hd.status + ", " + hd.text.length + " bytes");
+  var ft = await get("/includes/footer.html");
+  row("/includes/footer.html", ft.ok && ft.text.length>100 && ft.text.indexOf("<html")===-1 ? "ok" : "bad", "HTTP " + ft.status + ", " + ft.text.length + " bytes");
+
+  var pages = ["/hindi/genres/hindi-remix-top-100-hits.html", "/hindi/heroes/salman-khan-top-50-hits.html"];
+  for (var i=0;i<pages.length;i++){
+    var pg = await get(pages[i]);
+    var t = pg.text;
+    var scripts = (t.match(/<script/gi)||[]).length;
+    row(pages[i], pg.ok ? "ok" : "bad",
+      "HTTP " + pg.status + ", " + t.length + " bytes<br>" +
+      "Loads include.js: " + (t.indexOf('src="/js/include.js"')>-1) + "<br>" +
+      "Has &lt;div id=\"header\"&gt;: " + (t.indexOf('id="header"')>-1) + "<br>" +
+      "Has tab buttons: " + (t.match(/class="platform-tab/g)||[]).length + "<br>" +
+      "Has JioSaavn tab: " + (t.indexOf('data-tab="jiosaavn"')>-1) + "<br>" +
+      "Number of &lt;script&gt; tags: " + scripts);
+  }
+
+  // Run include.js for real on this page and see if header/footer arrive
+  var s = document.createElement("script");
+  s.src = "/js/include.js?check=" + Date.now();
+  s.onerror = function(){ row("Running include.js", "bad", "The browser could not load or run /js/include.js"); };
+  s.onload = function(){
+    document.dispatchEvent(new Event("DOMContentLoaded"));
+    setTimeout(function(){
+      var h = document.getElementById("header").innerHTML.length, f = document.getElementById("footer").innerHTML.length;
+      var bar = !!document.getElementById("bottom-bar");
+      row("Running include.js here", (h>100 && f>100) ? "ok" : "bad",
+        "Header loaded: " + (h>100) + " (" + h + " chars)<br>Footer loaded: " + (f>100) + " (" + f + " chars)<br>Bottom bar created: " + bar +
+        "<br>JavaScript errors: " + (errors.length ? errors.join(" | ") : "none"));
+    }, 2500);
+  };
+  document.body.appendChild(s);
+})();
+</script>
+</body>
+</html>
