@@ -7,148 +7,358 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
     <title>Shreya Ghoshal Top 100 Hindi Hits Playlist | PlaylistVerse</title>
-
-    <meta name="description"
-        content="Listen to the best Shreya Ghoshal Hindi songs on Spotify. Enjoy her top 100 Bollywood hits, romantic melodies, soulful ballads and chartbuster songs curated by PlaylistVerse.">
-
-    <meta name="keywords"
-        content="Shreya Ghoshal songs, Shreya Ghoshal Spotify playlist, Shreya Ghoshal Hindi songs, Shreya Ghoshal Bollywood hits, Shreya Ghoshal top songs, Shreya Ghoshal melodies">
-
+    <meta name="description" content="Listen to Shreya Ghoshal's top Hindi songs on Spotify, YouTube Music and Amazon Music, from Bairi Piya to Hazaar Baar, curated by PlaylistVerse.">
+    <meta name="keywords" content="Shreya Ghoshal songs, Shreya Ghoshal Spotify playlist, Shreya Ghoshal Hindi songs, Shreya Ghoshal Bollywood hits,Shreya Ghoshal Top 100 Hits, Shreya Ghoshal Youtube muisc Playlist, Shreya Ghoshal top songs, Hazaar Baar, Tum Kya Mile, Jugraafiya, Heeriye, Who is Shreya Ghoshal">
     <meta name="robots" content="index,follow">
-
     <link rel="canonical" href="https://playlistverse.in/hindi/singers/shreya-ghoshal-top-100-hits.html">
-
     <link rel="stylesheet" href="/style.css">
-
     <link rel="icon" href="/favicon.webp">
-
-    <!-- Open Graph -->
-
-    <meta property="og:type" content="website">
-
+    <meta property="og:type" content="music.playlist">
     <meta property="og:title" content="Shreya Ghoshal Top 100 Hindi Hits">
-
-    <meta property="og:description" content="Best Shreya Ghoshal Spotify playlist with soulful Bollywood hits.">
-
+    <meta property="og:description" content="Listen to Shreya Ghoshal's top Hindi songs on Spotify, YouTube Music and Amazon Music, from Bairi Piya to Hazaar Baar, curated by PlaylistVerse.">
     <meta property="og:url" content="https://playlistverse.in/hindi/singers/shreya-ghoshal-top-100-hits.html">
-
     <meta property="og:image" content="https://playlistverse.in/images/hindi/singers/shreya-ghoshal.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Shreya Ghoshal Top 100 Hindi Hits">
+    <meta name="twitter:description" content="Listen to Shreya Ghoshal's top Hindi songs on Spotify, YouTube Music and Amazon Music, from Bairi Piya to Hazaar Baar, curated by PlaylistVerse.">
+    <meta name="twitter:image" content="https://playlistverse.in/images/hindi/singers/shreya-ghoshal.webp">
+    <style>
+        .artist-faq { margin-top: 2.5rem; }
+        .faq-list { counter-reset: faq-counter; margin-top: 1.25rem; }
+        .faq-item {
+            counter-increment: faq-counter;
+            position: relative;
+            display: flex;
+            gap: 1rem;
+            padding: 1.1rem 1.25rem 1.1rem 1.1rem;
+            margin-bottom: 0.9rem;
+            border-left: 3px solid #4f46e5;
+            border-radius: 10px;
+            background: linear-gradient(90deg, rgba(79,70,229,0.06), rgba(6,182,212,0.04));
+        }
+        .faq-item::before {
+            content: counter(faq-counter);
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #4f46e5, #06b6d4);
+            color: #fff;
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+        .faq-body h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
+        .faq-body p { margin: 0; }
 
+        
+        .platform-tabs { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: nowrap; }
+        .platform-tab {
+            flex: 1;
+            border: none;
+            cursor: pointer;
+            padding: 0.55rem 0.6rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.92rem;
+            text-align: center;
+            white-space: nowrap;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+        @media (max-width: 480px) {
+            .platform-tabs { gap: 0.3rem; }
+            .platform-tab { padding: 0.45rem 0.3rem; font-size: 0.68rem; border-radius: 8px; }
+        }
+        .platform-tab[data-tab="spotify"] { color: #1DB954; background: rgba(29,185,84,0.10); }
+        .platform-tab[data-tab="spotify"].active { color: #fff; background: #1DB954; }
+
+        .platform-tab[data-tab="ytmusic"] { color: #FF0000; background: rgba(255,0,0,0.08); }
+        .platform-tab[data-tab="ytmusic"].active { color: #fff; background: #FF0000; }
+
+        .platform-tab[data-tab="amazonmusic"] { color: #00A8E1; background: rgba(0,168,225,0.10); }
+        .platform-tab[data-tab="amazonmusic"].active { color: #fff; background: #00A8E1; }
+
+        .platform-panel { display: none; }
+        .platform-panel.active { display: block; }
+        .amazon-music-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.75rem;
+            padding: 2rem 1.5rem;
+            border-radius: 12px;
+            background: linear-gradient(90deg, rgba(0,168,225,0.08), rgba(0,168,225,0.02));
+            border: 1px solid rgba(0,168,225,0.25);
+        }
+        .amazon-music-card p { margin: 0; }
+        .amazon-music-card a.btn-link {
+            display: inline-block;
+            padding: 0.6rem 1.3rem;
+            border-radius: 8px;
+            background: #00A8E1;
+            color: #fff;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .yt-music-card {
+            background: linear-gradient(90deg, rgba(255,0,0,0.08), rgba(255,0,0,0.02));
+            border: 1px solid rgba(255,0,0,0.25);
+        }
+        .yt-music-card a.btn-link.yt-btn { background: #FF0000; }
+.yt-preview-label {
+            font-size: 0.85rem;
+            color: #6b7280;
+            margin: 0.9rem 0 0.4rem;
+        }
+
+        .whatsapp-banner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            flex-wrap: nowrap;
+            padding: 1.1rem 1.4rem;
+            border-radius: 12px;
+            background: #25D366;
+            margin: 2.5rem 0;
+        }
+        .whatsapp-banner p {
+            margin: 0;
+            flex: 1;
+            min-width: 0;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.98rem;
+        }
+        .whatsapp-banner .wa-short { display: none; }
+        .whatsapp-banner a.btn-link {
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.55rem 1.2rem;
+            border-radius: 999px;
+            background: #fff;
+            color: #128C4A;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        @media (max-width: 600px) {
+            .whatsapp-banner { padding: 0.8rem 0.9rem; gap: 0.6rem; }
+            .whatsapp-banner p { font-size: 0.85rem; }
+            .whatsapp-banner .wa-long { display: none; }
+            .whatsapp-banner .wa-short { display: inline; }
+            .whatsapp-banner a.btn-link { padding: 0.45rem 0.8rem; font-size: 0.8rem; }
+        }
+        .suggest-song {
+            margin: 1.5rem 0 0;
+            padding: 0.9rem 1.1rem;
+            border-radius: 10px;
+            border-left: 3px solid #4f46e5;
+            background: rgba(79,70,229,0.06);
+        }
+        .suggest-song p { margin: 0; }
+        .suggest-song a { color: #4f46e5; font-weight: 600; }
+    
+        .section-title-row { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 0.5rem; }
+        .section-title-row h2 { margin: 0; }
+        .spotify-btn { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.5rem 1.1rem; border-radius: 999px; background: #1DB954; color: #fff; font-weight: 700; font-size: 0.9rem; text-decoration: none; white-space: nowrap; }
+        .spotify-btn:hover { background: #17a34a; }
+        .top10-list { margin: 0.75rem 0 0; padding-left: 1.4rem; }
+        .top10-list li { margin-bottom: 0.7rem; }
+        .trivia-list { margin: 0.75rem 0 0; padding-left: 1.2rem; }
+        .trivia-list li { margin-bottom: 0.65rem; }
+
+    </style>
 </head>
 
 <body>
-    <!-- Nav Bar -->
     <div id="header"></div>
 
-    <!-- ARTIST PROFILE SECTION -->
     <main class="artist-page-container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="/" aria-label="Home">
-                <i class="bi bi-house-door-fill"></i>
-            </a>
-            <span>›</span>
-
+            <a href="/" aria-label="Home"><i class="bi bi-house-door-fill"></i></a>
+            <span>&rsaquo;</span>
             <a href="../index.html">Hindi</a>
-            <span>›</span>
-
+            <span>&rsaquo;</span>
             <a href="index.html">Singers</a>
-            <span>›</span>
-
-            <span class="current">Shreya Ghoshal</span>
+            <span>&rsaquo;</span>
+            <span class="current">Shreya Ghoshal Top 100 Hits</span>
         </nav>
 
-        <!-- Artist Header with Custom Visual -->
         <div class="artist-header">
-            <!-- Drop your artist image here: images/hindi/singers/shreya-ghoshal.webp -->
-            <img src="/images/hindi/singers/shreya-ghoshal.webp" alt="Shreya Ghoshal Top Hits Spotify Playlist"
-                class="artist-cover-image">
-
+            <img src="/images/hindi/singers/shreya-ghoshal.webp" alt="Shreya Ghoshal Top Hits Spotify Playlist" class="artist-cover-image" width="320" height="320" decoding="async">
             <div class="artist-info">
-                <h1>Shreya Ghoshal</h1>
-                <p>She was 16 when Sanjay Leela Bhansali put her voice behind Aishwarya Rai in Devdas, and "Bairi Piya" won her a National Award before she'd even finished school. Since then it's been five National Awards, ten Filmfare Awards South, songs in a dozen-plus languages, and a habit of getting named the best of her generation by singers who were legends before she was born. Grab the hits from Devdas onward, classical numbers through to Chikni Chameli.
-                </p>
+                <h1>Shreya Ghoshal — Top Hindi Hits</h1>
+                <p>Sanjay Leela Bhansali chose her for Devdas (2002), and "Bairi Piya" won her a National Film Award at the very start of her career. Since then she has sung romantic ballads, classical-leaning melodies and big duets for almost every major composer in Hindi cinema. This playlist collects her best Hindi songs, from Devdas to the latest films.</p>
             </div>
         </div>
 
-        <!-- SPOTIFY PLAYLIST EMBEDS -->
         <section class="artist-playlists">
-            <h2>Top Playlists</h2>
+            <h2>Listen Now</h2>
 
-            <!-- Reusing your existing grid CSS for consistency -->
-            <div class="grid">
+            <div class="card">
+                <h3>🔥 Shreya Ghoshal Hindi Hits</h3>
 
-                <div class="card">
-                    <h3>🔥 Shreya Ghoshal Hindi Hits</h3>
-                    <iframe style="border-radius:12px" title="Shreya Ghoshal Hindi Hits"
+                <div class="platform-tabs" role="tablist">
+                    <button type="button" class="platform-tab active" data-tab="spotify">Spotify</button>
+                    <button type="button" class="platform-tab" data-tab="ytmusic">YouTube Music</button>
+                    <button type="button" class="platform-tab" data-tab="amazonmusic">Amazon Music</button>
+                </div>
+
+                <div class="platform-panel active" data-panel="spotify">
+                    <iframe style="border-radius:12px" title="Shreya Ghoshal Hindi Hits on Spotify"
                         src="https://open.spotify.com/embed/playlist/1VzKOq14I0NyWV1bFOvUxv" width="100%" height="352"
-                        frameBorder="0" allowfullscreen=""
+                        frameborder="0" allowfullscreen=""
                         allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
                         loading="lazy"></iframe>
                 </div>
 
-                <!-- <div class="card">
-                    <h3>❤️ Romantic Melodies</h3>
-                    <iframe style="border-radius:12px" src="YOUR_SPOTIFY_EMBED_URL_2" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                </div> -->
+                <div class="platform-panel" data-panel="ytmusic">
+                    <div class="amazon-music-card yt-music-card">
+                        <p>Prefer listening in the YouTube Music app? Tap below to open the full playlist there.</p>
+                        <a class="btn-link yt-btn" href="https://music.youtube.com/playlist?list=PLUq-fCX05tN3zluHbQKzUi3Igzgsgwn0m" target="_blank" rel="noopener noreferrer">Open in YouTube Music</a>
+                    </div>
+                    <p class="yt-preview-label">Or preview it right here:</p>
+                    <iframe style="border-radius:12px;" title="Shreya Ghoshal Hindi Hits preview on YouTube"
+                        src="https://www.youtube.com/embed/videoseries?list=PLUq-fCX05tN3zluHbQKzUi3Igzgsgwn0m"
+                        width="100%" height="352" frameBorder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen loading="lazy"></iframe>
+                </div>
 
+                <div class="platform-panel" data-panel="amazonmusic">
+                    <div class="amazon-music-card">
+                        <p>Amazon Music doesn't support embedded playlist players, so this one opens directly in Amazon Music.</p>
+                        <a class="btn-link" href="https://music.amazon.in/user-playlists/1abeb7bc04e44c61ade0cf4e4a59ac13i8n0" target="_blank" rel="noopener noreferrer">Open in Amazon Music</a>
+                    </div>
+                </div>
             </div>
         </section>
 
+        <section class="artist-bio">
+            <h2>Who Is Shreya Ghoshal?</h2>
+            <p>Shreya Ghoshal was born on 12 March 1984 in Berhampore, West Bengal. She became known through the Zee TV singing show Sa Re Ga Ma, and her Bollywood playback debut came with <em>Devdas</em> (2002), directed by Sanjay Leela Bhansali. She sang five songs in the film, including "Bairi Piya" and "Dola Re Dola".</p>
+            <p>"Bairi Piya" won her the National Film Award for Best Female Playback Singer, and more National Awards followed, including for "Dheere Jalna" from <em>Paheli</em> and "Yeh Ishq Haaye" from <em>Jab We Met</em>. She also sings in Bengali, Tamil, Telugu, Marathi, Kannada and many other languages.</p>
+        </section>
+
+        <section class="artist-tracklist">
+            <div class="section-title-row">
+                <h2>Top 10 Shreya Ghoshal Hindi Songs</h2>
+                <a class="spotify-btn" href="https://open.spotify.com/playlist/1VzKOq14I0NyWV1bFOvUxv" target="_blank" rel="noopener noreferrer"><i class="bi bi-spotify"></i> Listen on Spotify</a>
+            </div>
+            <ol class="top10-list">
+                <li><strong>Hazaar Baar</strong> — Baby John (2024). A duet with Arijit Singh from the Hindi action film.</li>
+                <li><strong>Tum Kya Mile</strong> — Rocky Aur Rani Kii Prem Kahaani (2023). Composed by Pritam, sung with Arijit Singh.</li>
+                <li><strong>Jugraafiya</strong> — Super 30 (2019). Composed by Ajay-Atul, with lyrics by Amitabh Bhattacharya, sung with Udit Narayan.</li>
+                <li><strong>Aahista Aahista</strong> — Bachna Ae Haseeno (2008). A Vishal-Shekhar composition, sung with Lucky Ali.</li>
+                <li><strong>Khayalon Mein</strong> — Raaz 3 (2012). Composed by Jeet Gannguli, with lyrics by Kumaar.</li>
+                <li><strong>Agar Tum Mil Jao</strong> — Zeher (2005). Composed by Anu Malik. Shreya sang the female version, and Udit Narayan sang the male one.</li>
+                <li><strong>Teri Meri</strong> — Bodyguard (2011). Himesh Reshammiya's composition, sung with Rahat Fateh Ali Khan. Shreya won awards for it, including at the IIFA Awards.</li>
+                <li><strong>Sunn Raha Hai</strong> — Aashiqui 2 (2013). The female version of Ankit Tiwari's song. It won her an IIFA Award, among others.</li>
+                <li><strong>Heeriye</strong> — Happy Hardy and Heer (2020). Composed by Himesh Reshammiya, sung with Arijit Singh.</li>
+                <li><strong>Aashiq Banaya Aapne</strong> — Aashiq Banaya Aapne (2005). Himesh Reshammiya's title track, sung with him. The director picked a newer voice for the female parts, and it was hers.</li>
+            </ol>
+            <p style="margin-top:0.9rem"><em>With a career this long, any top 10 is a personal pick. These are the songs I keep coming back to.</em></p>
+        </section>
+
+        <div class="whatsapp-banner">
+            <p><i class="bi bi-whatsapp"></i> <span class="wa-long">Follow PlaylistVerse on WhatsApp for new playlist drops</span><span class="wa-short">Follow us on WhatsApp</span></p>
+            <a class="btn-link" href="https://whatsapp.com/channel/0029VaDkrvS6rsQqKtzeWH0n" target="_blank" rel="noopener noreferrer">Follow Channel</a>
+        </div>
+
         <section>
+            <h2>Why This Playlist</h2>
+            <p>It covers her romantic hits, her duets and the songs she sang for big films, in one place. You can play it right here on the page, on Spotify, YouTube Music or Amazon Music, and I add new songs when they earn their place.</p>
+            <div class="suggest-song">
+                <p>Missing a favourite Shreya Ghoshal song? <a href="mailto:playlistverse.in@gmail.com?subject=Song%20suggestion%3A%20Shreya%20Ghoshal">Suggest it here</a></p>
+            </div>
+        </section>
 
-            <h2>Why Listen to this Playlist?</h2>
-
-            <ul>
-
-                <li>100 handpicked songs</li>
-
-                <li>Best romantic hits</li>
-
-                <li>Soulful, evergreen melodies</li>
-
-                <li>High quality Spotify playlist</li>
-
-                <li>Regularly updated</li>
-
-            </ul>
-
+        <section class="artist-faq">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>Which film was Shreya Ghoshal's Bollywood debut?</h3>
+                        <p>Her Bollywood playback debut was Devdas (2002), directed by Sanjay Leela Bhansali. She sang five songs in it, including "Bairi Piya" and "Dola Re Dola".</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>Which Shreya Ghoshal songs won National Awards?</h3>
+                        <p>Among them are "Bairi Piya" from Devdas, "Dheere Jalna" from Paheli and "Yeh Ishq Haaye" from Jab We Met.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>Who sang the female version of Sunn Raha Hai?</h3>
+                        <p>Shreya Ghoshal sang the female version of "Sunn Raha Hai" from Aashiqui 2 (2013). The song was composed by Ankit Tiwari.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>Where can I listen to this playlist?</h3>
+                        <p>On this page you can play it on Spotify, and open it on YouTube Music or Amazon Music using the tabs under Listen Now.</p>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <section class="related-artists">
-
             <h2>You May Also Like</h2>
-
-            <div class="related-grid">
-
-                <a href="../heroes/shah-rukh-khan-top-100-hits.html" class="related-card">
-                    <img src="/images/hindi/heroes/shah-rukh-khan.webp" alt="Shah Rukh Khan" loading="lazy">
-                    <h3>Shah Rukh Khan</h3>
+            <div class="related-grid" id="relatedGrid">
+                <a href="arijit-singh-top-100-hits.html" class="related-card">
+                    <img src="/images/hindi/singers/arijit-singh.webp" alt="Arijit Singh" loading="lazy">
+                    <h3>Arijit Singh</h3>
                 </a>
-
-                <a href="../../telugu/singers/spb-top-500-hits.html" class="related-card">
-                    <img src="/images/telugu/singers/spb.webp" alt="SP Balasubrahmanyam" loading="lazy">
-                    <h3>SP Balasubrahmanyam</h3>
+                <a href="udit-narayan-top-100-hits.html" class="related-card">
+                    <img src="/images/hindi/singers/udit-narayan.webp" alt="Udit Narayan" loading="lazy">
+                    <h3>Udit Narayan</h3>
                 </a>
-
+                <a href="alka-yagnik-top-100-hits.html" class="related-card">
+                    <img src="/images/hindi/singers/alka-yagnik.webp" alt="Alka Yagnik" loading="lazy">
+                    <h3>Alka Yagnik</h3>
+                </a>
+                <a href="shreya-ghoshal-arijit-singh-duet-hits.html" class="related-card">
+                    <img src="/images/hindi/singers/shreya-ghoshal-and-arijit-singh.webp" alt="Shreya Ghoshal and Arijit Singh" loading="lazy">
+                    <h3>Shreya Ghoshal &amp; Arijit Singh</h3>
+                </a>
             </div>
-
         </section>
-
     </main>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MusicPlaylist", "name": "Shreya Ghoshal Top 100 Hindi Hits", "description": "Listen to Shreya Ghoshal's top Hindi songs on Spotify, YouTube Music and Amazon Music, from Bairi Piya to Hazaar Baar, curated by PlaylistVerse.", "url": "https://playlistverse.in/hindi/singers/shreya-ghoshal-top-100-hits.html", "image": "https://playlistverse.in/images/hindi/singers/shreya-ghoshal.webp", "numTracks": "100"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://playlistverse.in/"}, {"@type": "ListItem", "position": 2, "name": "Hindi", "item": "https://playlistverse.in/hindi/index.html"}, {"@type": "ListItem", "position": 3, "name": "Singers", "item": "https://playlistverse.in/hindi/singers/index.html"}, {"@type": "ListItem", "position": 4, "name": "Shreya Ghoshal", "item": "https://playlistverse.in/hindi/singers/shreya-ghoshal-top-100-hits.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which film was Shreya Ghoshal's Bollywood debut?", "acceptedAnswer": {"@type": "Answer", "text": "Her Bollywood playback debut was Devdas (2002), directed by Sanjay Leela Bhansali. She sang five songs in it, including \"Bairi Piya\" and \"Dola Re Dola\"."}}, {"@type": "Question", "name": "Which Shreya Ghoshal songs won National Awards?", "acceptedAnswer": {"@type": "Answer", "text": "Among them are \"Bairi Piya\" from Devdas, \"Dheere Jalna\" from Paheli and \"Yeh Ishq Haaye\" from Jab We Met."}}, {"@type": "Question", "name": "Who sang the female version of Sunn Raha Hai?", "acceptedAnswer": {"@type": "Answer", "text": "Shreya Ghoshal sang the female version of \"Sunn Raha Hai\" from Aashiqui 2 (2013). The song was composed by Ankit Tiwari."}}, {"@type": "Question", "name": "Where can I listen to this playlist?", "acceptedAnswer": {"@type": "Answer", "text": "On this page you can play it on Spotify, and open it on YouTube Music or Amazon Music using the tabs under Listen Now."}}]}]}</script>
+    <script>
+        (function () {
+            var tabs = document.querySelectorAll(".platform-tab");
+            var panels = document.querySelectorAll(".platform-panel");
+            tabs.forEach(function (tab) {
+                tab.addEventListener("click", function () {
+                    var target = tab.getAttribute("data-tab");
+                    tabs.forEach(function (t) { t.classList.remove("active"); });
+                    panels.forEach(function (p) { p.classList.remove("active"); });
+                    tab.classList.add("active");
+                    document.querySelector('.platform-panel[data-panel="' + target + '"]').classList.add("active");
+                });
+            });
+        })();
+    </script>
 
-    <script type="application/ld+json">
-
-{
- "@context":"https://schema.org",
- "@type":"MusicPlaylist",
- "name":"Shreya Ghoshal Top 100 Hindi Hits",
- "description":"Best Shreya Ghoshal Hindi songs playlist",
- "url":"https://playlistverse.in/hindi/singers/shreya-ghoshal-top-100-hits.html",
- "image":"https://playlistverse.in/images/hindi/singers/shreya-ghoshal.webp",
- "numTracks":"100"
-}
-
-</script>
+    <script>
+        (function () {
+            var grid = document.getElementById("relatedGrid");
+            if (!grid) return;
+            var cards = Array.prototype.slice.call(grid.children);
+            for (var i = cards.length - 1; i > 0; i--) {
+                var j = Math.floor(Math.random() * (i + 1));
+                var tmp = cards[i]; cards[i] = cards[j]; cards[j] = tmp;
+            }
+            cards.forEach(function (c) { grid.appendChild(c); });
+        })();
+    </script>
 
 </body>
 <div id="footer"></div>
