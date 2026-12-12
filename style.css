@@ -94,7 +94,8 @@ body {
 }
 
 .dropdown button,
-.dropdown>a.dropdown-toggle {
+.dropdown>a.dropdown-toggle,
+.dropdown>a.nav-plain {
     background: none;
     border: none;
     color: #b3b3b3;
@@ -108,7 +109,8 @@ body {
 }
 
 .dropdown button:hover,
-.dropdown>a.dropdown-toggle:hover {
+.dropdown>a.dropdown-toggle:hover,
+.dropdown>a.nav-plain:hover {
     color: #ffffff;
 }
 
@@ -821,7 +823,8 @@ main.home-main {
     }
 
     .dropdown button,
-    .dropdown>a.dropdown-toggle {
+    .dropdown>a.dropdown-toggle,
+.dropdown>a.nav-plain {
 
         width: 100%;
 
@@ -882,6 +885,16 @@ main.home-main {
 
     /* On touch devices :hover is unreliable, so open/close is driven by
    the .open class toggled via JS on tap of the dropdown button */
+    /* Phones keep :hover "stuck" after a tap, which kept collapsed menus
+   visible. Only the .open class may show a menu on mobile. */
+    .dropdown:not(.open)>.dropdown-content {
+        display: none;
+    }
+
+    .dropdown:not(.open)>.dropdown-toggle i {
+        transform: none;
+    }
+
     .dropdown.open>.dropdown-content {
 
         display: block;
