@@ -2606,3 +2606,30 @@ main.home-main {
         min-height: 138px;
     }
 }
+
+/* Desktop header: logo left, menu centred, search alone in the right corner */
+@media (min-width: 769px) {
+    .navbar {
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        align-items: center;
+    }
+
+    .navbar-right {
+        display: contents;
+    }
+
+    .logo {
+        grid-column: 1;
+        justify-self: start;
+    }
+
+    .nav-links {
+        grid-column: 2;
+    }
+
+    .search-toggle {
+        grid-column: 3;
+        justify-self: end;
+    }
+}
