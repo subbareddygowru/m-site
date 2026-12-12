@@ -6,143 +6,349 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-    <title>Hindi Remix Top 100 Hits Playlist | PlaylistVerse</title>
-
-    <meta name="description" content="Listen to the top 100 Hindi remix hits on Spotify, curated by PlaylistVerse.">
-
-    <meta name="keywords" content="Hindi remix songs, Bollywood remix playlist, Hindi DJ remix, remix hits Spotify">
-
+    <title>Hindi Remix Top 100 Hits Playlist | Top 10 Bollywood Remixes | PlaylistVerse</title>
+    <meta name="description" content="Listen to the top 100 Hindi remix hits on Spotify, from Aashiq Banaya Aapne and Ya Ali to Twist and Crazy Kiya Re. Remix hits from movie albums, picked by PlaylistVerse.">
+    <meta name="keywords" content="Hindi remix songs, Bollywood remix playlist, Hindi DJ remix, Aashiq Banaya Aapne remix, Ya Ali remix, Twist remix, Crazy Kiya Re remix, Jhalak Dikhla Ja remix, Singham remix, remix hits Spotify">
     <meta name="robots" content="index,follow">
-
     <link rel="canonical" href="https://playlistverse.in/hindi/genres/hindi-remix-top-100-hits.html">
-
     <link rel="stylesheet" href="/style.css">
-
     <link rel="icon" href="/favicon.webp">
-
-    <!-- Open Graph -->
-
-    <meta property="og:type" content="website">
-
+    <meta property="og:type" content="music.playlist">
     <meta property="og:title" content="Hindi Remix Top 100 Hits">
-
-    <meta property="og:description" content="A curated Spotify playlist of the top 100 Bollywood remix tracks.">
-
+    <meta property="og:description" content="Listen to the top 100 Hindi remix hits on Spotify, from Aashiq Banaya Aapne and Ya Ali to Twist and Crazy Kiya Re. Remix hits from movie albums, picked by PlaylistVerse.">
     <meta property="og:url" content="https://playlistverse.in/hindi/genres/hindi-remix-top-100-hits.html">
-
     <meta property="og:image" content="https://playlistverse.in/images/hindi/genres/hindi-remix-top-100-hits.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Hindi Remix Top 100 Hits">
+    <meta name="twitter:description" content="Listen to the top 100 Hindi remix hits on Spotify, from Aashiq Banaya Aapne and Ya Ali to Twist and Crazy Kiya Re. Remix hits from movie albums, picked by PlaylistVerse.">
+    <meta name="twitter:image" content="https://playlistverse.in/images/hindi/genres/hindi-remix-top-100-hits.webp">
+    <style>
+        .artist-faq { margin-top: 2.5rem; }
+        .faq-list { counter-reset: faq-counter; margin-top: 1.25rem; }
+        .faq-item {
+            counter-increment: faq-counter;
+            position: relative;
+            display: flex;
+            gap: 1rem;
+            padding: 1.1rem 1.25rem 1.1rem 1.1rem;
+            margin-bottom: 0.9rem;
+            border-left: 3px solid #4f46e5;
+            border-radius: 10px;
+            background: linear-gradient(90deg, rgba(79,70,229,0.06), rgba(6,182,212,0.04));
+        }
+        .faq-item::before {
+            content: counter(faq-counter);
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #4f46e5, #06b6d4);
+            color: #fff;
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+        .faq-body h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
+        .faq-body p { margin: 0; }
 
+        
+        .platform-tabs { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: nowrap; }
+        .platform-tab {
+            flex: 1;
+            border: none;
+            cursor: pointer;
+            padding: 0.55rem 0.6rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.92rem;
+            text-align: center;
+            white-space: nowrap;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+        @media (max-width: 480px) {
+            .platform-tabs { gap: 0.3rem; }
+            .platform-tab { padding: 0.45rem 0.3rem; font-size: 0.68rem; border-radius: 8px; }
+        }
+        .platform-tab[data-tab="spotify"] { color: #1DB954; background: rgba(29,185,84,0.10); }
+        .platform-tab[data-tab="spotify"].active { color: #fff; background: #1DB954; }
+
+        .platform-tab[data-tab="ytmusic"] { color: #FF0000; background: rgba(255,0,0,0.08); }
+        .platform-tab[data-tab="ytmusic"].active { color: #fff; background: #FF0000; }
+
+        .platform-tab[data-tab="amazonmusic"] { color: #00A8E1; background: rgba(0,168,225,0.10); }
+        .platform-tab[data-tab="amazonmusic"].active { color: #fff; background: #00A8E1; }
+
+        .platform-panel { display: none; }
+        .platform-panel.active { display: block; }
+        .amazon-music-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.75rem;
+            padding: 2rem 1.5rem;
+            border-radius: 12px;
+            background: linear-gradient(90deg, rgba(0,168,225,0.08), rgba(0,168,225,0.02));
+            border: 1px solid rgba(0,168,225,0.25);
+        }
+        .amazon-music-card p { margin: 0; }
+        .amazon-music-card a.btn-link {
+            display: inline-block;
+            padding: 0.6rem 1.3rem;
+            border-radius: 8px;
+            background: #00A8E1;
+            color: #fff;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .jiosaavn-card {
+            background: linear-gradient(90deg, rgba(43,197,180,0.10), rgba(43,197,180,0.02));
+            border: 1px solid rgba(43,197,180,0.30);
+        }
+        .jiosaavn-card a.btn-link.saavn-btn { background: #2BC5B4; }
+        .platform-tab[data-tab="jiosaavn"] { color: #17a392; background: rgba(43,197,180,0.12); }
+        .platform-tab[data-tab="jiosaavn"].active { color: #fff; background: #2BC5B4; }
+        .yt-music-card {
+            background: linear-gradient(90deg, rgba(255,0,0,0.08), rgba(255,0,0,0.02));
+            border: 1px solid rgba(255,0,0,0.25);
+        }
+        .yt-music-card a.btn-link.yt-btn { background: #FF0000; }
+.yt-preview-label {
+            font-size: 0.85rem;
+            color: #6b7280;
+            margin: 0.9rem 0 0.4rem;
+        }
+
+        .whatsapp-banner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            flex-wrap: nowrap;
+            padding: 1.1rem 1.4rem;
+            border-radius: 12px;
+            background: #25D366;
+            margin: 2.5rem 0;
+        }
+        .whatsapp-banner p {
+            margin: 0;
+            flex: 1;
+            min-width: 0;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.98rem;
+        }
+        .whatsapp-banner .wa-short { display: none; }
+        .whatsapp-banner a.btn-link {
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.55rem 1.2rem;
+            border-radius: 999px;
+            background: #fff;
+            color: #128C4A;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        @media (max-width: 600px) {
+            .whatsapp-banner { padding: 0.8rem 0.9rem; gap: 0.6rem; }
+            .whatsapp-banner p { font-size: 0.85rem; }
+            .whatsapp-banner .wa-long { display: none; }
+            .whatsapp-banner .wa-short { display: inline; }
+            .whatsapp-banner a.btn-link { padding: 0.45rem 0.8rem; font-size: 0.8rem; }
+        }
+        .suggest-song {
+            margin: 1.5rem 0 0;
+            padding: 0.9rem 1.1rem;
+            border-radius: 10px;
+            border-left: 3px solid #4f46e5;
+            background: rgba(79,70,229,0.06);
+        }
+        .suggest-song p { margin: 0; }
+        .suggest-song a { color: #4f46e5; font-weight: 600; }
+    
+        .section-title-row { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 0.5rem; }
+        .section-title-row h2 { margin: 0; }
+        .spotify-btn { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.5rem 1.1rem; border-radius: 999px; background: #1DB954; color: #fff; font-weight: 700; font-size: 0.9rem; text-decoration: none; white-space: nowrap; }
+        .spotify-btn:hover { background: #17a34a; }
+        .top10-list { margin: 0.75rem 0 0; padding-left: 1.4rem; }
+        .top10-list li { margin-bottom: 0.7rem; }
+        .trivia-list { margin: 0.75rem 0 0; padding-left: 1.2rem; }
+        .trivia-list li { margin-bottom: 0.65rem; }
+
+    </style>
 </head>
 
 <body>
-    <!-- Nav Bar -->
     <div id="header"></div>
 
-    <!-- PLAYLIST PROFILE SECTION -->
     <main class="artist-page-container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="/" aria-label="Home">
-                <i class="bi bi-house-door-fill"></i>
-            </a>
+            <a href="/" aria-label="Home"><i class="bi bi-house-door-fill"></i></a>
             <span>&rsaquo;</span>
-
             <a href="../index.html">Hindi</a>
             <span>&rsaquo;</span>
-
             <a href="index.html">Genres</a>
             <span>&rsaquo;</span>
-
             <span class="current">Hindi Remix Top 100 Hits</span>
         </nav>
 
-        <!-- Header with Custom Visual -->
         <div class="artist-header">
-            <!-- Drop your image here: images/hindi/genres/hindi-remix-top-100-hits.webp -->
-            <img src="/images/hindi/genres/hindi-remix-top-100-hits.webp" alt="Hindi Remix Top 100 Hits Spotify Playlist"
-                class="artist-cover-image">
-
+            <img src="/images/hindi/genres/hindi-remix-top-100-hits.webp" alt="Hindi Remix Top 100 Hits Spotify Playlist" class="artist-cover-image" width="320" height="320" decoding="async">
             <div class="artist-info">
                 <h1>Hindi Remix Top 100 Hits</h1>
-                <p>
-                    The 100 biggest Bollywood remix tracks, reworked with punchy beats and club-ready drops, built for dance floors, gym sessions and late-night drives.
-                </p>
+                <p>These are the Bollywood remixes people actually dance to. Most come straight from movie albums, where the film's own songs got a heavier beat and a club-ready remix.</p>
             </div>
         </div>
 
-        <!-- SPOTIFY PLAYLIST EMBED -->
         <section class="artist-playlists">
-            <h2>Top Playlist</h2>
+            <h2>Listen Now</h2>
 
-            <div class="grid">
+            <div class="card">
+                <h3>🔥 Hindi Remix Top 100 Hits | Bollywood Remix Hits</h3>
 
-                <div class="card">
-                    <h3>🔥 Hindi Remix Top 100 Hits</h3>
-                    <iframe style="border-radius:12px" title="🔥 Hindi Remix Top 100 Hits"
+                <div class="platform-tabs" role="tablist">
+                    <button type="button" class="platform-tab active" data-tab="spotify">Spotify</button>
+                    <button type="button" class="platform-tab" data-tab="ytmusic">YouTube Music</button>
+                    <button type="button" class="platform-tab" data-tab="amazonmusic">Amazon Music</button>
+                    <button type="button" class="platform-tab" data-tab="jiosaavn">JioSaavn</button>
+                </div>
+
+                <div class="platform-panel active" data-panel="spotify">
+                    <iframe style="border-radius:12px" title="Hindi Remix Top 100 Hits on Spotify"
                         src="https://open.spotify.com/embed/playlist/2MfizMT1ha7v8awsYLYpJN" width="100%" height="352"
                         frameBorder="0" allowfullscreen=""
                         allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
                         loading="lazy"></iframe>
                 </div>
 
+                <div class="platform-panel" data-panel="ytmusic">
+                    <div class="amazon-music-card yt-music-card">
+                        <p>Prefer listening in the YouTube Music app? Tap below to open the full playlist there.</p>
+                        <a class="btn-link yt-btn" href="https://music.youtube.com/playlist?list=PLeapSY-BQuak" target="_blank" rel="noopener noreferrer">Open in YouTube Music</a>
+                    </div>
+                    <p class="yt-preview-label">Or preview it right here:</p>
+                    <iframe style="border-radius:12px;" title="Hindi Remix Top 100 Hits preview on YouTube"
+                        src="https://www.youtube.com/embed/videoseries?list=PLeapSY-BQuak"
+                        width="100%" height="352" frameBorder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen loading="lazy"></iframe>
+                </div>
+
+                <div class="platform-panel" data-panel="amazonmusic">
+                    <div class="amazon-music-card">
+                        <p>Amazon Music doesn't support embedded playlist players, so this one opens directly in Amazon Music.</p>
+                        <a class="btn-link" href="https://music.amazon.in/user-playlists/65c876243c894cb0ad11cfcc8041232ci8e0" target="_blank" rel="noopener noreferrer">Open in Amazon Music</a>
+                    </div>
+                </div>
+
+                <div class="platform-panel" data-panel="jiosaavn">
+                    <div class="amazon-music-card jiosaavn-card">
+                        <p>JioSaavn doesn't support embedded playlist players, so this one opens directly in JioSaavn.</p>
+                        <a class="btn-link saavn-btn" href="https://www.saavn.com/s/playlist/e0f57eb0c931069ee1f8081cda6a4f35/hindi-remix-top-100-hits-%7c-bollywood-remix-hits/vNzgW4aQnF1m4zJandeM4A__" target="_blank" rel="noopener noreferrer">Open in JioSaavn</a>
+                    </div>
+                </div>
             </div>
         </section>
+
+        <section class="about-artist">
+            <h2>About this Playlist</h2>
+            <p>This playlist is a collection of remix hits from movie albums, along with a few other remix hits. Back in the 2000s, a lot of Bollywood soundtracks came with their own remix versions, and those versions ended up in clubs, weddings and car stereos for years.</p>
+            <p>I didn't include recreated songs here, the ones where an old film song is sung again for a new film. This is only the remixes, so if you want songs like Ya Ali or Aashiq Banaya Aapne, you'll find them here.</p>
+        </section>
+
+        <section class="artist-tracklist">
+            <div class="section-title-row">
+                <h2>Top 10 Hindi Remix Hits</h2>
+                <a class="spotify-btn" href="https://open.spotify.com/playlist/2MfizMT1ha7v8awsYLYpJN" target="_blank" rel="noopener noreferrer"><i class="bi bi-spotify"></i> Listen on Spotify</a>
+            </div>
+            <ol class="top10-list">
+                <li><strong>Aashiq Banaya Aapne (Remix)</strong> — Aashiq Banaya Aapne (2005): Himesh Reshammiya's title track, in its remix version.</li>
+                <li><strong>Ya Ali (Remix)</strong> — Gangster (2006): Zubeen Garg's song from the film, composed by Pritam.</li>
+                <li><strong>Aisa Jadoo (Remix)</strong> — Khakee (2004): the Sunidhi Chauhan song composed by Ram Sampath.</li>
+                <li><strong>Twist (Remix)</strong> — Love Aaj Kal (2009): Pritam's song, with a remix on the album itself.</li>
+                <li><strong>Crazy Kiya Re (Remix)</strong> — Dhoom 2 (2006): Sunidhi Chauhan's song, which came with a remix on the Dhoom 2 album.</li>
+                <li><strong>Jhalak Dikhla Ja (Remix)</strong> — Aksar (2006): Himesh Reshammiya's song, with a remix on the album.</li>
+                <li><strong>Singham (Remix)</strong> — Singham (2011): the title track sung by Sukhwinder Singh, composed by Ajay-Atul, with a remix on the album.</li>
+                <li><strong>Pappu Can't Dance Saala (Remix)</strong> — Jaane Tu... Ya Jaane Na (2008): A. R. Rahman's song, which has a remix on the album.</li>
+                <li><strong>Character Dheela</strong> — Ready (2011): Salman Khan's song from the film, composed by Pritam.</li>
+                <li><strong>Aahun Aahun (Remix)</strong> — Love Aaj Kal (2009): another Pritam song from the same album, with a remix included.</li>
+            </ol>
+            <p style="margin-top:0.9rem"><em>These are my own top 10: remix hits from movie albums, plus a few other remix hits. Recreated songs aren't part of it. A top 10 is always a personal pick.</em></p>
+        </section>
+
+        
+
+        <div class="whatsapp-banner">
+            <p><i class="bi bi-whatsapp"></i> <span class="wa-long">Follow PlaylistVerse on WhatsApp for new playlist drops</span><span class="wa-short">Follow us on WhatsApp</span></p>
+            <a class="btn-link" href="https://whatsapp.com/channel/0029VaDkrvS6rsQqKtzeWH0n" target="_blank" rel="noopener noreferrer">Follow Channel</a>
+        </div>
 
         <section>
 
             <h2>Why Listen to this Playlist?</h2>
 
-            <ul>
+            <p>I picked remix hits from movie albums, plus a few other remix hits that I'd happily play again. It's 100 tracks, and I add new ones when they earn their place.</p>
 
-                <li>Top 100 Bollywood remix tracks in one place</li>
+            <p>You can play it right here on the page, so there's nothing to install.</p>
 
-                <li>Club-ready beats and high-energy drops</li>
-
-                <li>Great for workouts, drives and parties</li>
-
-                <li>High quality embedded Spotify playlist</li>
-
-                <li>Regularly updated</li>
-
-            </ul>
-
-        </section>
-
-        <section class="related-artists">
-
-            <h2>You May Also Like</h2>
-
-            <div class="related-grid">
-                <a href="hindi-mashup-hits.html" class="related-card">
-                    <img src="/images/hindi/genres/hindi-mashup-hits.webp" alt="Hindi Mashup Hits" loading="lazy">
-                    <h3>Hindi Mashup Hits</h3>
-                </a>
-
-                <a href="hindi-item-songs-top-100-hits.html" class="related-card">
-                    <img src="/images/hindi/genres/hindi-item-songs-top-100-hits.webp" alt="Hindi Item Songs Top 100 Hits" loading="lazy">
-                    <h3>Hindi Item Songs Top 100 Hits</h3>
-                </a>
+            <div class="suggest-song">
+                <p>Missing a favourite Hindi remix? <a href="mailto:playlistverse.in@gmail.com?subject=Song%20suggestion%3A%20Hindi%20Remix">Suggest it here</a></p>
             </div>
 
         </section>
 
+        <section class="artist-faq">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>What kind of songs are in this playlist?</h3>
+                        <p>Remix hits from movie albums, plus a few other remix hits. Songs that were recreated or re-sung for a new film are not part of this playlist.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>Is this playlist good for the gym and parties?</h3>
+                        <p>Yes, that's mostly what it's for. The tracks are high-energy, so it works for workouts, road trips and house parties.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>Do you add new remixes?</h3>
+                        <p>Yes. When a new remix is good enough to sit next to the old favourites, it goes in.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>Does the playlist include recreated songs?</h3>
+                        <p>No. It's only remixes, mostly from movie albums like Gangster, Dhoom 2 and Love Aaj Kal.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="related-artists">
+            <h2>You May Also Like</h2>
+            <div class="related-grid" id="relatedGrid">
+                <a href="hindi-mashup-hits.html" class="related-card">
+                    <img src="/images/hindi/genres/hindi-mashup-hits.webp" alt="Hindi Mashup Hits" loading="lazy">
+                    <h3>Hindi Mashup Hits</h3>
+                </a>
+                <a href="hindi-item-songs-top-100-hits.html" class="related-card">
+                    <img src="/images/hindi/genres/hindi-item-songs-top-100-hits.webp" alt="Hindi Item Songs Top 100 Hits" loading="lazy">
+                    <h3>Hindi Item Songs Top 100 Hits</h3>
+                </a>
+                <a href="/telugu/genres/telugu-remix-top-50-hits.html" class="related-card">
+                    <img src="/images/telugu/genres/telugu-remix-top-50-hits.webp" alt="Telugu Remix Top 50 Hits" loading="lazy">
+                    <h3>Telugu Remix Top 50 Hits</h3>
+                </a>
+            </div>
+        </section>
+
     </main>
 
-    <script type="application/ld+json">
-
-{
- "@context":"https://schema.org",
- "@type":"MusicPlaylist",
- "name":"🔥 Hindi Remix Top 100 Hits",
- "description":"Listen to the top 100 Hindi remix hits on Spotify, curated by PlaylistVerse.",
- "url":"https://playlistverse.in/hindi/genres/hindi-remix-top-100-hits.html",
- "image":"https://playlistverse.in/images/hindi/genres/hindi-remix-top-100-hits.webp"
-}
-
-</script>
-
-</body>
-<div id="footer"></div>
-
-<script src="/js/include.js"></script>
-
-</html>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MusicPlaylist","name":"Hindi Remix Top 100 Hits","description":"Listen to the top 100 Hindi remix hits on Spotify, from Aashiq Banaya Aapne and Ya Ali to Twist and Crazy Kiya Re. Remix hits from movie albums, picked by PlaylistVerse.","url":"https://playlistverse.in/hindi/genres/hindi-remix-top-100-hits.html","image":"https://playlistverse.in/images/hindi/genres/hindi-remix-top-100-hits.webp","numTracks":"100"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://playlistverse.in/"},{"@type":"ListItem","position":2,"name":"Hindi","item":"https://playlistverse.in/hindi/index.html"},{"@type":"ListItem","position":3,"name":"Genres","item":"https://playlistverse.in/hindi/genres/index.html"},{"@type":"ListItem","position":4,"name":"Hindi Remix Top 100 Hits","item":"https://playlistverse.in/hindi/genres/hindi-remix-top-100-hits.html"}]},{"@type":"FAQPa
