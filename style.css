@@ -68,6 +68,12 @@ body {
     box-shadow: 0 3px 10px rgba(0, 0, 0, .4);
 }
 
+/* The dimmer behind the mobile menu is a flex child of the bar; hiding it
+   on desktop lets the search button sit in the far right corner. */
+.nav-backdrop {
+    display: none;
+}
+
 .navbar-right {
     display: flex;
     align-items: center;
