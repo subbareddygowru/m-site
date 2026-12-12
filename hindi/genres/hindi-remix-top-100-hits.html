@@ -179,6 +179,12 @@
         .trivia-list { margin: 0.75rem 0 0; padding-left: 1.2rem; }
         .trivia-list li { margin-bottom: 0.65rem; }
 
+        .listen-on { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-top: 0.9rem; }
+        .listen-on-label { font-weight: 700; font-size: 0.9rem; color: #555; }
+        .listen-on a { display: inline-flex; width: 44px; height: 44px; border-radius: 50%; align-items: center; justify-content: center; transition: transform .15s; }
+        .listen-on a:hover { transform: translateY(-2px); }
+        .listen-on svg { width: 24px; height: 24px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+        .listen-on .lo-sp { background: #1DB954; } .listen-on .lo-yt { background: #FF0000; } .listen-on .lo-am { background: #00A8E1; } .listen-on .lo-js { background: #2BC5B4; }
     </style>
 </head>
 
@@ -201,6 +207,13 @@
             <div class="artist-info">
                 <h1>Hindi Remix Top 100 Hits</h1>
                 <p>These are the Bollywood remixes people actually dance to. Most come straight from movie albums, where the film's own songs got a heavier beat and a club-ready remix.</p>
+                <div class="listen-on">
+                    <span class="listen-on-label">Listen on</span>
+                    <a class="lo-sp" href="https://open.spotify.com/playlist/2MfizMT1ha7v8awsYLYpJN" target="_blank" rel="noopener noreferrer" aria-label="Listen on Spotify" title="Spotify"><svg viewBox="0 0 24 24"><path d="M5 9c5-1.5 10-1 14 1.5M6 13c4-1 8-.7 11 1.2M7 16.5c3-.7 6-.4 8.5 1"/></svg></a>
+                    <a class="lo-yt" href="https://music.youtube.com/playlist?list=PLeapSY-BQuak" target="_blank" rel="noopener noreferrer" aria-label="Listen on YouTube Music" title="YouTube Music"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M10.5 9l4 3-4 3z" fill="#fff"/></svg></a>
+                    <a class="lo-am" href="https://music.amazon.in/user-playlists/65c876243c894cb0ad11cfcc8041232ci8e0" target="_blank" rel="noopener noreferrer" aria-label="Listen on Amazon Music" title="Amazon Music"><svg viewBox="0 0 24 24"><path d="M10 17V7l7-1.5v10"/><circle cx="8" cy="17" r="2" fill="#fff"/><circle cx="15" cy="15.5" r="2" fill="#fff"/></svg></a>
+                    <a class="lo-js" href="https://www.saavn.com/s/playlist/e0f57eb0c931069ee1f8081cda6a4f35/hindi-remix-top-100-hits-%7c-bollywood-remix-hits/vNzgW4aQnF1m4zJandeM4A__" target="_blank" rel="noopener noreferrer" aria-label="Listen on JioSaavn" title="JioSaavn"><svg viewBox="0 0 24 24"><path d="M16 8.5c-1-1.5-3-2-4.5-1.2-2 1-1.5 3 .5 3.7l2 .8c2 .8 2.3 2.8.4 3.8-1.6.9-3.7.4-4.9-1.1"/></svg></a>
+                </div>
             </div>
         </div>
 
