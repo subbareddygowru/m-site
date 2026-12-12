@@ -47,6 +47,15 @@ body {
 
 
 /* --- NAVIGATION BAR --- */
+/* The header is injected into #header, which is only as tall as the bar,
+   so the sticky behaviour has to live on this wrapper to keep the bar
+   pinned to the top while scrolling. */
+#header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
 .navbar {
     display: flex;
     justify-content: space-between;
