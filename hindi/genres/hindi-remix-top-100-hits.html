@@ -351,4 +351,40 @@
 
     </main>
 
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MusicPlaylist","name":"Hindi Remix Top 100 Hits","description":"Listen to the top 100 Hindi remix hits on Spotify, from Aashiq Banaya Aapne and Ya Ali to Twist and Crazy Kiya Re. Remix hits from movie albums, picked by PlaylistVerse.","url":"https://playlistverse.in/hindi/genres/hindi-remix-top-100-hits.html","image":"https://playlistverse.in/images/hindi/genres/hindi-remix-top-100-hits.webp","numTracks":"100"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://playlistverse.in/"},{"@type":"ListItem","position":2,"name":"Hindi","item":"https://playlistverse.in/hindi/index.html"},{"@type":"ListItem","position":3,"name":"Genres","item":"https://playlistverse.in/hindi/genres/index.html"},{"@type":"ListItem","position":4,"name":"Hindi Remix Top 100 Hits","item":"https://playlistverse.in/hindi/genres/hindi-remix-top-100-hits.html"}]},{"@type":"FAQPa
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MusicPlaylist","name":"Hindi Remix Top 100 Hits","description":"Listen to the top 100 Hindi remix hits on Spotify, from Aashiq Banaya Aapne and Ya Ali to Twist and Crazy Kiya Re. Remix hits from movie albums, picked by PlaylistVerse.","url":"https://playlistverse.in/hindi/genres/hindi-remix-top-100-hits.html","image":"https://playlistverse.in/images/hindi/genres/hindi-remix-top-100-hits.webp","numTracks":"100"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://playlistverse.in/"},{"@type":"ListItem","position":2,"name":"Hindi","item":"https://playlistverse.in/hindi/index.html"},{"@type":"ListItem","position":3,"name":"Genres","item":"https://playlistverse.in/hindi/genres/index.html"},{"@type":"ListItem","position":4,"name":"Hindi Remix Top 100 Hits","item":"https://playlistverse.in/hindi/genres/hindi-remix-top-100-hits.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What kind of songs are in this playlist?","acceptedAnswer":{"@type":"Answer","text":"Remix hits from movie albums, plus a few other remix hits. Songs that were recreated or re-sung for a new film are not part of this playlist."}},{"@type":"Question","name":"Is this playlist good for the gym and parties?","acceptedAnswer":{"@type":"Answer","text":"Yes, that's mostly what it's for. The tracks are high-energy, so it works for workouts, road trips and house parties."}},{"@type":"Question","name":"Do you add new remixes?","acceptedAnswer":{"@type":"Answer","text":"Yes. When a new remix is good enough to sit next to the old favourites, it goes in."}},{"@type":"Question","name":"Does the playlist include recreated songs?","acceptedAnswer":{"@type":"Answer","text":"No. It's only remixes, mostly from movie albums like Gangster, Dhoom 2 and Love Aaj Kal."}}]}]}</script>
+
+    <script>
+        (function () {
+            var tabs = document.querySelectorAll(".platform-tab");
+            var panels = document.querySelectorAll(".platform-panel");
+            tabs.forEach(function (tab) {
+                tab.addEventListener("click", function () {
+                    var target = tab.getAttribute("data-tab");
+                    tabs.forEach(function (t) { t.classList.remove("active"); });
+                    panels.forEach(function (p) { p.classList.remove("active"); });
+                    tab.classList.add("active");
+                    document.querySelector('.platform-panel[data-panel="' + target + '"]').classList.add("active");
+                });
+            });
+        })();
+    </script>
+
+    <script>
+        (function () {
+            var grid = document.getElementById("relatedGrid");
+            if (!grid) return;
+            var cards = Array.prototype.slice.call(grid.children);
+            for (var i = cards.length - 1; i > 0; i--) {
+                var j = Math.floor(Math.random() * (i + 1));
+                var tmp = cards[i]; cards[i] = cards[j]; cards[j] = tmp;
+            }
+            cards.forEach(function (c) { grid.appendChild(c); });
+        })();
+    </script>
+
+</body>
+<div id="footer"></div>
+
+<script src="/js/include.js"></script>
+
+</html>
