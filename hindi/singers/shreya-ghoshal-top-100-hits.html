@@ -22,173 +22,7 @@
     <meta name="twitter:title" content="Shreya Ghoshal Top 100 Hindi Hits">
     <meta name="twitter:description" content="Listen to Shreya Ghoshal's top Hindi songs on Spotify, YouTube Music and Amazon Music, from Bairi Piya to Hazaar Baar, curated by PlaylistVerse.">
     <meta name="twitter:image" content="https://playlistverse.in/images/hindi/singers/shreya-ghoshal.webp">
-    <style>
-        .artist-faq { margin-top: 2.5rem; }
-        .faq-list { counter-reset: faq-counter; margin-top: 1.25rem; }
-        .faq-item {
-            counter-increment: faq-counter;
-            position: relative;
-            display: flex;
-            gap: 1rem;
-            padding: 1.1rem 1.25rem 1.1rem 1.1rem;
-            margin-bottom: 0.9rem;
-            border-left: 3px solid #4f46e5;
-            border-radius: 10px;
-            background: linear-gradient(90deg, rgba(79,70,229,0.06), rgba(6,182,212,0.04));
-        }
-        .faq-item::before {
-            content: counter(faq-counter);
-            flex-shrink: 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 2rem;
-            height: 2rem;
-            border-radius: 50%;
-            background: linear-gradient(135deg, #4f46e5, #06b6d4);
-            color: #fff;
-            font-weight: 700;
-            font-size: 0.95rem;
-        }
-        .faq-body h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
-        .faq-body p { margin: 0; }
-
-        
-        .platform-tabs { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: nowrap; }
-        .platform-tab {
-            flex: 1;
-            border: none;
-            cursor: pointer;
-            padding: 0.55rem 0.6rem;
-            border-radius: 999px;
-            font-weight: 600;
-            font-size: 0.92rem;
-            text-align: center;
-            white-space: nowrap;
-            transition: background 0.15s ease, color 0.15s ease;
-        }
-        @media (max-width: 480px) {
-            .platform-tabs { gap: 0.3rem; }
-            .platform-tab { padding: 0.45rem 0.3rem; font-size: 0.68rem; border-radius: 8px; }
-        }
-        .platform-tab[data-tab="spotify"] { color: #1DB954; background: rgba(29,185,84,0.10); }
-        .platform-tab[data-tab="spotify"].active { color: #fff; background: #1DB954; }
-
-        .platform-tab[data-tab="ytmusic"] { color: #FF0000; background: rgba(255,0,0,0.08); }
-        .platform-tab[data-tab="ytmusic"].active { color: #fff; background: #FF0000; }
-
-        .platform-tab[data-tab="amazonmusic"] { color: #00A8E1; background: rgba(0,168,225,0.10); }
-        .platform-tab[data-tab="amazonmusic"].active { color: #fff; background: #00A8E1; }
-
-        .platform-panel { display: none; }
-        .platform-panel.active { display: block; }
-        .amazon-music-card {
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            gap: 0.75rem;
-            padding: 2rem 1.5rem;
-            border-radius: 12px;
-            background: linear-gradient(90deg, rgba(0,168,225,0.08), rgba(0,168,225,0.02));
-            border: 1px solid rgba(0,168,225,0.25);
-        }
-        .amazon-music-card p { margin: 0; }
-        .amazon-music-card a.btn-link {
-            display: inline-block;
-            padding: 0.6rem 1.3rem;
-            border-radius: 8px;
-            background: #00A8E1;
-            color: #fff;
-            font-weight: 600;
-            text-decoration: none;
-        }
-        .yt-music-card {
-            background: linear-gradient(90deg, rgba(255,0,0,0.08), rgba(255,0,0,0.02));
-            border: 1px solid rgba(255,0,0,0.25);
-        }
-        .yt-music-card a.btn-link.yt-btn { background: #FF0000; }
-.yt-preview-label {
-            font-size: 0.85rem;
-            color: #6b7280;
-            margin: 0.9rem 0 0.4rem;
-        }
-
-        .whatsapp-banner {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 0.75rem;
-            flex-wrap: nowrap;
-            padding: 1.1rem 1.4rem;
-            border-radius: 12px;
-            background: #25D366;
-            margin: 2.5rem 0;
-        }
-        .whatsapp-banner p {
-            margin: 0;
-            flex: 1;
-            min-width: 0;
-            color: #fff;
-            font-weight: 600;
-            font-size: 0.98rem;
-        }
-        .whatsapp-banner .wa-short { display: none; }
-        .whatsapp-banner a.btn-link {
-            flex-shrink: 0;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            padding: 0.55rem 1.2rem;
-            border-radius: 999px;
-            background: #fff;
-            color: #128C4A;
-            font-weight: 700;
-            text-decoration: none;
-            white-space: nowrap;
-        }
-        @media (max-width: 600px) {
-            .whatsapp-banner { padding: 0.8rem 0.9rem; gap: 0.6rem; }
-            .whatsapp-banner p { font-size: 0.85rem; }
-            .whatsapp-banner .wa-long { display: none; }
-            .whatsapp-banner .wa-short { display: inline; }
-            .whatsapp-banner a.btn-link { padding: 0.45rem 0.8rem; font-size: 0.8rem; }
-        }
-        .suggest-song {
-            margin: 1.5rem 0 0;
-            padding: 0.9rem 1.1rem;
-            border-radius: 10px;
-            border-left: 3px solid #4f46e5;
-            background: rgba(79,70,229,0.06);
-        }
-        .suggest-song p { margin: 0; }
-        .suggest-song a { color: #4f46e5; font-weight: 600; }
-    
-        .section-title-row { display: flex; align-items: center; justify-content: flex-start; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.5rem; }
-        .section-title-row h2 { margin: 0; }
-        .spotify-btn { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.5rem 1.1rem; border-radius: 999px; background: #1DB954; color: #fff; font-weight: 700; font-size: 0.9rem; text-decoration: none; white-space: nowrap; }
-        .spotify-btn:hover { background: #17a34a; }
-        .top10-list { margin: 0.75rem 0 0; padding-left: 1.4rem; }
-        .top10-list li { margin-bottom: 0.7rem; }
-        .trivia-list { margin: 0.75rem 0 0; padding-left: 1.2rem; }
-        .trivia-list li { margin-bottom: 0.65rem; }
-
-        /* Easier reading: indent each paragraph and leave a gap between them */
-        .artist-bio p, .artist-page-container section > p { text-indent: 1.8em; line-height: 1.75; margin: 0 0 1.2rem; }
-        .artist-bio p:last-child { margin-bottom: 0.6rem; }
-        .top10-list li { margin-bottom: 0.7rem; line-height: 1.65; }
-        .listen-on { display: flex; align-items: center; gap: 0.7rem; flex-wrap: wrap; margin: 1rem 0 0; }
-        .listen-on-label { font-weight: 700; font-size: 0.95rem; color: #bbb; }
-        .listen-on a { display: inline-flex; width: 44px; height: 44px; border-radius: 50%; align-items: center; justify-content: center; transition: transform .15s; }
-        .listen-on a:hover { transform: translateY(-2px); }
-        .listen-on svg { width: 24px; height: 24px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-        .listen-on .lo-sp { background: #1DB954; }
-        .listen-on a img { width: 44px; height: 44px; display: block; border-radius: 50%; }
-        .listen-on a.lo-am { border-radius: 10px; }
-        .listen-on a.lo-am img { border-radius: 10px; }
-        @media (max-width: 768px) { .listen-on { justify-content: center; } }
-        .trivia-list { margin: 0.75rem 0 0; padding-left: 1.2rem; }
-        .trivia-list li { margin-bottom: 0.65rem; line-height: 1.65; }
-    </style>
+    <link rel="stylesheet" href="/artist-page.css">
 </head>
 
 <body>
@@ -320,4 +154,87 @@
             <h2>Frequently Asked Questions</h2>
             <div class="faq-list">
                 <div class="faq-item">
-                    <div class="faq-bod
+                    <div class="faq-body">
+                        <h3>Which film was Shreya Ghoshal's Bollywood debut?</h3>
+                        <p>Her Bollywood playback debut was Devdas (2002), directed by Sanjay Leela Bhansali. She sang five songs in it, including "Bairi Piya" and "Dola Re Dola".</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>Which Shreya Ghoshal songs won National Awards?</h3>
+                        <p>Among them are "Bairi Piya" from Devdas, "Dheere Jalna" from Paheli and "Yeh Ishq Haaye" from Jab We Met.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>Who sang the female version of Sunn Raha Hai?</h3>
+                        <p>Shreya Ghoshal sang the female version of "Sunn Raha Hai" from Aashiqui 2 (2013). The song was composed by Ankit Tiwari.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-body">
+                        <h3>Where can I listen to this playlist?</h3>
+                        <p>On this page you can play it on Spotify, and open it on YouTube Music or Amazon Music using the tabs under Listen Now.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="related-artists">
+            <h2>You May Also Like</h2>
+            <div class="related-grid" id="relatedGrid">
+                <a href="arijit-singh-top-100-hits.html" class="related-card">
+                    <img src="/images/hindi/singers/arijit-singh.webp" alt="Arijit Singh" loading="lazy">
+                    <h3>Arijit Singh</h3>
+                </a>
+                <a href="udit-narayan-top-100-hits.html" class="related-card">
+                    <img src="/images/hindi/singers/udit-narayan.webp" alt="Udit Narayan" loading="lazy">
+                    <h3>Udit Narayan</h3>
+                </a>
+                <a href="alka-yagnik-top-100-hits.html" class="related-card">
+                    <img src="/images/hindi/singers/alka-yagnik.webp" alt="Alka Yagnik" loading="lazy">
+                    <h3>Alka Yagnik</h3>
+                </a>
+                <a href="shreya-ghoshal-arijit-singh-duet-hits.html" class="related-card">
+                    <img src="/images/hindi/singers/shreya-ghoshal-and-arijit-singh.webp" alt="Shreya Ghoshal and Arijit Singh" loading="lazy">
+                    <h3>Shreya Ghoshal &amp; Arijit Singh</h3>
+                </a>
+            </div>
+        </section>
+    </main>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MusicPlaylist", "name": "Shreya Ghoshal Top 100 Hindi Hits", "description": "Listen to Shreya Ghoshal's top Hindi songs on Spotify, YouTube Music and Amazon Music, from Bairi Piya to Hazaar Baar, curated by PlaylistVerse.", "url": "https://playlistverse.in/hindi/singers/shreya-ghoshal-top-100-hits.html", "image": "https://playlistverse.in/images/hindi/singers/shreya-ghoshal.webp", "numTracks": "100"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://playlistverse.in/"}, {"@type": "ListItem", "position": 2, "name": "Hindi", "item": "https://playlistverse.in/hindi/index.html"}, {"@type": "ListItem", "position": 3, "name": "Singers", "item": "https://playlistverse.in/hindi/singers/index.html"}, {"@type": "ListItem", "position": 4, "name": "Shreya Ghoshal", "item": "https://playlistverse.in/hindi/singers/shreya-ghoshal-top-100-hits.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which film was Shreya Ghoshal's Bollywood debut?", "acceptedAnswer": {"@type": "Answer", "text": "Her Bollywood playback debut was Devdas (2002), directed by Sanjay Leela Bhansali. She sang five songs in it, including \"Bairi Piya\" and \"Dola Re Dola\"."}}, {"@type": "Question", "name": "Which Shreya Ghoshal songs won National Awards?", "acceptedAnswer": {"@type": "Answer", "text": "Among them are \"Bairi Piya\" from Devdas, \"Dheere Jalna\" from Paheli and \"Yeh Ishq Haaye\" from Jab We Met."}}, {"@type": "Question", "name": "Who sang the female version of Sunn Raha Hai?", "acceptedAnswer": {"@type": "Answer", "text": "Shreya Ghoshal sang the female version of \"Sunn Raha Hai\" from Aashiqui 2 (2013). The song was composed by Ankit Tiwari."}}, {"@type": "Question", "name": "Where can I listen to this playlist?", "acceptedAnswer": {"@type": "Answer", "text": "On this page you can play it on Spotify, and open it on YouTube Music or Amazon Music using the tabs under Listen Now."}}]}]}</script>
+    <script>
+        (function () {
+            var tabs = document.querySelectorAll(".platform-tab");
+            var panels = document.querySelectorAll(".platform-panel");
+            tabs.forEach(function (tab) {
+                tab.addEventListener("click", function () {
+                    var target = tab.getAttribute("data-tab");
+                    tabs.forEach(function (t) { t.classList.remove("active"); });
+                    panels.forEach(function (p) { p.classList.remove("active"); });
+                    tab.classList.add("active");
+                    document.querySelector('.platform-panel[data-panel="' + target + '"]').classList.add("active");
+                });
+            });
+        })();
+    </script>
+
+    <script>
+        (function () {
+            var grid = document.getElementById("relatedGrid");
+            if (!grid) return;
+            var cards = Array.prototype.slice.call(grid.children);
+            for (var i = cards.length - 1; i > 0; i--) {
+                var j = Math.floor(Math.random() * (i + 1));
+                var tmp = cards[i]; cards[i] = cards[j]; cards[j] = tmp;
+            }
+            cards.forEach(function (c) { grid.appendChild(c); });
+        })();
+    </script>
+
+</body>
+<div id="footer"></div>
+
+<script src="/js/include.js"></script>
+
+</html>
