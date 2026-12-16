@@ -153,6 +153,7 @@
         .artist-bio p:last-child { margin-bottom: 0.6rem; }
         .top10-list li { margin-bottom: 0.7rem; line-height: 1.65; padding-left: 0.5rem; }
         .listen-on { display: flex; align-items: center; gap: 0.7rem; flex-wrap: wrap; margin: 1rem 0 0; }
+        .listen-on-center { justify-content: center; }
         .listen-on-label { font-weight: 700; font-size: 0.95rem; color: #bbb; }
         .listen-on a { display: inline-flex; width: 44px; height: 44px; border-radius: 50%; align-items: center; justify-content: center; transition: transform .15s; }
         .listen-on a:hover { transform: translateY(-2px); }
