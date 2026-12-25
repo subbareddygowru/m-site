@@ -164,3 +164,7 @@
         @media (max-width: 768px) { .listen-on { justify-content: center; } }
         .trivia-list { margin: 0.75rem 0 0; padding-left: 1.2rem; }
         .trivia-list li { margin-bottom: 0.65rem; line-height: 1.65; }
+        .jiosaavn-card { background: linear-gradient(90deg, rgba(43,197,180,0.10), rgba(43,197,180,0.02)); border: 1px solid rgba(43,197,180,0.30); }
+        .jiosaavn-card a.btn-link.saavn-btn { background: #2BC5B4; }
+        .platform-tab[data-tab="jiosaavn"] { color: #17a392; background: rgba(43,197,180,0.12); }
+        .platform-tab[data-tab="jiosaavn"].active { color: #fff; background: #2BC5B4; }
