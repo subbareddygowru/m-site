@@ -355,3 +355,42 @@ document.addEventListener("DOMContentLoaded", function ()
 
 
 });
+
+
+// Mouse drag-to-scroll for the swipeable preview rows (touch screens already swipe natively)
+(function () {
+    var down = null, moved = false;
+    document.addEventListener("pointerdown", function (e) {
+        if (e.pointerType !== "mouse" || e.button !== 0) return;
+        var row = e.target.closest && e.target.closest(".playlist-section .hero-grid");
+        if (!row || row.scrollWidth <= row.clientWidth) return;
+        down = { row: row, x: e.clientX, left: row.scrollLeft };
+        moved = false;
+    });
+    document.addEventListener("pointermove", function (e) {
+        if (!down) return;
+        var dx = e.clientX - down.x;
+        if (!moved && Math.abs(dx) > 5) {
+            moved = true;
+            down.row.style.scrollSnapType = "none";
+            down.row.style.cursor = "grabbing";
+        }
+        if (moved) down.row.scrollLeft = down.left - dx;
+    });
+    function end() {
+        if (!down) return;
+        var row = down.row;
+        down = null;
+        row.style.cursor = "";
+        setTimeout(function () { row.style.scrollSnapType = ""; }, 50);
+    }
+    document.addEventListener("pointerup", end);
+    document.addEventListener("pointercancel", end);
+    // a drag should not open the card that was under the mouse
+    document.addEventListener("click", function (e) {
+        if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; }
+    }, true);
+    document.addEventListener("dragstart", function (e) {
+        if (e.target.closest && e.target.closest(".playlist-section .hero-grid")) e.preventDefault();
+    });
+})();
