@@ -2676,3 +2676,25 @@ a.btn, a.btn2 { display: inline-block; text-decoration: none; }
 @media (min-width: 769px) {
     .hero-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 24px 20px; }
 }
+
+/* Mobile: preview rows (Popular Heroes etc.) become one swipeable row */
+@media (max-width: 768px) {
+    .playlist-section .hero-grid {
+        display: flex;
+        gap: 12px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: 6px;
+    }
+    .playlist-section .hero-grid::-webkit-scrollbar { display: none; }
+    .playlist-section .hero-grid .hero-card {
+        flex: 0 0 42%;
+        scroll-snap-align: start;
+    }
+}
+
+@media (max-width: 768px) {
+    .playlist-section .hero-grid { cursor: grab; }
+}
